@@ -1,0 +1,2546 @@
+{
+ "v": "20261216",
+ "words": {
+  "ansprechend": {
+   "file": "img/ansprechend.webp",
+   "author": "bebal",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "getrennt": {
+   "file": "img/getrennt.webp",
+   "author": "Squirk",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "wach": {
+   "file": "img/wach.webp",
+   "author": "usarmywach",
+   "licence": "CC PDM 1.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "aufmerksam": {
+   "file": "img/aufmerksam.webp",
+   "author": "blumenbiene",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "willkommen": {
+   "file": "img/willkommen.webp",
+   "author": "blakespot",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Silvester": {
+   "file": "img/silvester.webp",
+   "author": "Marcel Berkmann",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "schade": {
+   "file": "img/schade.webp",
+   "author": "dierk schaefer",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "engagiert": {
+   "file": "img/engagiert.webp",
+   "author": "Kohle erSetzen!",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Deutsch": {
+   "file": "img/deutsch.webp",
+   "author": "archer10 (Dennis)",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "genervt": {
+   "file": "img/genervt.webp",
+   "author": "Petra HARRIS",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "bewusst": {
+   "file": "img/bewusst.webp",
+   "author": "grueneberlin",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "offline": {
+   "file": "img/offline.webp",
+   "author": "Bilal Kamoon",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "ärgerlich": {
+   "file": "img/rgerlich.webp",
+   "author": "elschy",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "frech": {
+   "file": "img/frech.webp",
+   "author": "blumenbiene",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "giftig": {
+   "file": "img/giftig.webp",
+   "author": "NTNU, Faculty of Natural Sciences",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "befristet": {
+   "file": "img/befristet.webp",
+   "author": "luzifair",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Türkisch": {
+   "file": "img/t-rkisch.webp",
+   "author": "Polybert49",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "besorgt": {
+   "file": "img/besorgt.webp",
+   "author": "bitpage",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "gewohnt": {
+   "file": "img/gewohnt.webp",
+   "author": "e-ole4",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "betrunken": {
+   "file": "img/betrunken.webp",
+   "author": "iSchack",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "unentschlossen": {
+   "file": "img/unentschlossen.webp",
+   "author": "Plusea",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "ungebrochen": {
+   "file": "img/ungebrochen.webp",
+   "author": "crossingeurope",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "andere": {
+   "file": "img/andere.webp",
+   "author": "labormikro",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "liebevoll": {
+   "file": "img/liebevoll.webp",
+   "author": "Reishunger",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "deutsch": {
+   "file": "img/deutsch.webp",
+   "author": "archer10 (Dennis)",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "digital": {
+   "file": "img/digital.webp",
+   "author": "kevin dooley",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "zuversichtlich": {
+   "file": "img/zuversichtlich.webp",
+   "author": "SPD-Schleswig-Holstein",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "mehrfach": {
+   "file": "img/mehrfach.webp",
+   "author": "Stefan-Mueller-climate",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "bestechend": {
+   "file": "img/bestechend.webp",
+   "author": "Zeitfixierer",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "effektiv": {
+   "file": "img/effektiv.webp",
+   "author": "moonhouse",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "klar": {
+   "file": "img/klar.webp",
+   "author": "Nationalmuseet",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "super": {
+   "file": "img/super.webp",
+   "author": "FotoFromFoto",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "produziert": {
+   "file": "img/produziert.webp",
+   "author": "dierk schaefer",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "monoton": {
+   "file": "img/monoton.webp",
+   "author": "rundenreisen.org",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "einsam": {
+   "file": "img/einsam.webp",
+   "author": "Wolfgang Vullhorst",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "radikal": {
+   "file": "img/radikal.webp",
+   "author": "Bea Serendipity / Ghee",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "reif": {
+   "file": "img/reif.webp",
+   "author": "MHikeBike",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Französisch": {
+   "file": "img/franz-sisch.webp",
+   "author": "rellob",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "entfernt": {
+   "file": "img/entfernt.webp",
+   "author": "Stefan-Mueller-climate",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "schick": {
+   "file": "img/schick.webp",
+   "author": "Horasis",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "smart": {
+   "file": "img/smart.webp",
+   "author": "Robert W",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "entschieden": {
+   "file": "img/entschieden.webp",
+   "author": "drikkes",
+   "licence": "CC PDM 1.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "stumm": {
+   "file": "img/stumm.webp",
+   "author": "kadluba",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "sparsam": {
+   "file": "img/sparsam.webp",
+   "author": "Halloween HJB",
+   "licence": "CC CC0 1.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "bestimmt": {
+   "file": "img/bestimmt.webp",
+   "author": "Attac Österreich",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "ewig": {
+   "file": "img/ewig.webp",
+   "author": "Uwe Kaufmann1",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "faszinierend": {
+   "file": "img/faszinierend.webp",
+   "author": "webvideopreis",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "maskulin": {
+   "file": "img/maskulin.webp",
+   "author": "dierk schaefer",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "unverständlich": {
+   "file": "img/unverst-ndlich.webp",
+   "author": "johl",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "feminin": {
+   "file": "img/feminin.webp",
+   "author": "Bear17",
+   "licence": "CC BY-SA 4.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "verzweifelt": {
+   "file": "img/verzweifelt.webp",
+   "author": "westher",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "unverändert": {
+   "file": "img/unver-ndert.webp",
+   "author": "issxxx",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "rechtzeitig": {
+   "file": "img/rechtzeitig.webp",
+   "author": "DB409DRK",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "fett": {
+   "file": "img/fett.webp",
+   "author": "Luigi Rosa",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "fest": {
+   "file": "img/fest.webp",
+   "author": "Hypnotica Studios Infinite",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "intellektuell": {
+   "file": "img/intellektuell.webp",
+   "author": "jonsson",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "finanziell": {
+   "file": "img/finanziell.webp",
+   "author": "trungthanh24",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "eigene": {
+   "file": "img/eigene.webp",
+   "author": "studiospecialplace",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "aggressiv": {
+   "file": "img/aggressiv.webp",
+   "author": "aj82",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "flüssig": {
+   "file": "img/fl-ssig.webp",
+   "author": "Schrottperlen",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "männlich": {
+   "file": "img/m-nnlich.webp",
+   "author": "michaelmueller410",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "unpassend": {
+   "file": "img/unpassend.webp",
+   "author": "mdornseif",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "anwesend": {
+   "file": "img/anwesend.webp",
+   "author": "gruenenrw",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "absolut": {
+   "file": "img/absolut.webp",
+   "author": "qthomasbower",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "erste": {
+   "file": "img/erste.webp",
+   "author": "Ca_500000",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "aufwändig": {
+   "file": "img/aufw-ndig.webp",
+   "author": "bebal",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "fremd": {
+   "file": "img/fremd.webp",
+   "author": "H",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "geboren": {
+   "file": "img/geboren.webp",
+   "author": "VIPevent",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "unbestimmt": {
+   "file": "img/unbestimmt.webp",
+   "author": "bebal",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "radioaktiv": {
+   "file": "img/radioaktiv.webp",
+   "author": "gruenenrw",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "doppelt": {
+   "file": "img/doppelt.webp",
+   "author": "Dirk Ahrens",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "gebraucht": {
+   "file": "img/gebraucht.webp",
+   "author": "Stefan Müller (climate)",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "ähnlich": {
+   "file": "img/hnlich.webp",
+   "author": "Casey Hugelfink",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "erhältlich": {
+   "file": "img/erh-ltlich.webp",
+   "author": "michaeltk",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "gehoben": {
+   "file": "img/gehoben.webp",
+   "author": "Webdevil666",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "asiatisch": {
+   "file": "img/asiatisch.webp",
+   "author": "labormikro",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "exakt": {
+   "file": "img/exakt.webp",
+   "author": "Glory Cycles",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "kahl": {
+   "file": "img/kahl.webp",
+   "author": "VIPevent",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "fair": {
+   "file": "img/fair.webp",
+   "author": "Gareth1953 All Right Now",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "genial": {
+   "file": "img/genial.webp",
+   "author": "inakihuarte",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "echt": {
+   "file": "img/echt.webp",
+   "author": "maartmeester",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "schlaflos": {
+   "file": "img/schlaflos.webp",
+   "author": "jugendpresse.deutschland",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "gespannt": {
+   "file": "img/gespannt.webp",
+   "author": "speed4presse",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "gesucht": {
+   "file": "img/gesucht.webp",
+   "author": "apfelauge",
+   "licence": "CC CC0 1.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "inoffiziell": {
+   "file": "img/inoffiziell.webp",
+   "author": "Stamnariophilus",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "großartig": {
+   "file": "img/gro-artig.webp",
+   "author": "SkodaPortal",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "früher": {
+   "file": "img/fr-her.webp",
+   "author": "Uwe Kaufmann1",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "ledig": {
+   "file": "img/ledig.webp",
+   "author": "hemkes",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "geregelt": {
+   "file": "img/geregelt.webp",
+   "author": "linksfraktion",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "hektisch": {
+   "file": "img/hektisch.webp",
+   "author": "dridde",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "vorbildlich": {
+   "file": "img/vorbildlich.webp",
+   "author": "anjalorenz",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "hilfsbereit": {
+   "file": "img/hilfsbereit.webp",
+   "author": "micknfranzie",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "gedruckt": {
+   "file": "img/gedruckt.webp",
+   "author": ".:",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "verheiratet": {
+   "file": "img/verheiratet.webp",
+   "author": "helmi099",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "geschützt": {
+   "file": "img/gesch-tzt.webp",
+   "author": "Dornenwolf",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "indirekt": {
+   "file": "img/indirekt.webp",
+   "author": "bebal",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "cool": {
+   "file": "img/cool.webp",
+   "author": "DoctorButtsMD",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "haltbar": {
+   "file": "img/haltbar.webp",
+   "author": "In Memoriam: chrisbulle",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "nächste": {
+   "file": "img/n-chste.webp",
+   "author": "Gerd Bilow!",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "intensiv": {
+   "file": "img/intensiv.webp",
+   "author": "jugendpresse.deutschland",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "vehement": {
+   "file": "img/vehement.webp",
+   "author": "Howard J Duncan",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "irreal": {
+   "file": "img/irreal.webp",
+   "author": "oseillo",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "komplett": {
+   "file": "img/komplett.webp",
+   "author": "Last Hero",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "kurios": {
+   "file": "img/kurios.webp",
+   "author": "fabola",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "jahrelang": {
+   "file": "img/jahrelang.webp",
+   "author": "der sich den wolf tanzt",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "korrekt": {
+   "file": "img/korrekt.webp",
+   "author": "Jürg Vollmer",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "kulturell": {
+   "file": "img/kulturell.webp",
+   "author": "fluffisch",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "menschlich": {
+   "file": "img/menschlich.webp",
+   "author": "TamaraAzizova",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "bar": {
+   "file": "img/bar.webp",
+   "author": "Sam Howzit",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "letzte": {
+   "file": "img/letzte.webp",
+   "author": "Stefan-Mueller-climate",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "ökologisch": {
+   "file": "img/kologisch.webp",
+   "author": "Oeko-Institut e.V",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "live": {
+   "file": "img/live.webp",
+   "author": "Heisenberg Media",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "geehrt": {
+   "file": "img/geehrt.webp",
+   "author": "VIPevent",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "regional": {
+   "file": "img/regional.webp",
+   "author": "Steven Pisano",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "prominent": {
+   "file": "img/prominent.webp",
+   "author": "Christopher Barson",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "neutral": {
+   "file": "img/neutral.webp",
+   "author": "Wonderlane",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "schrecklich": {
+   "file": "img/schrecklich.webp",
+   "author": "zak mc",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "selbstverständlich": {
+   "file": "img/selbstverst-ndlich.webp",
+   "author": "ohphoria.de",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "seriös": {
+   "file": "img/seri-s.webp",
+   "author": "kadluba",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "fit": {
+   "file": "img/fit.webp",
+   "author": "kevin dooley",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "täglich": {
+   "file": "img/t-glich.webp",
+   "author": "7C0",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "nah": {
+   "file": "img/nah.webp",
+   "author": "dvanzuijlekom",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "nervig": {
+   "file": "img/nervig.webp",
+   "author": "baynado1978",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "stürmisch": {
+   "file": "img/st-rmisch.webp",
+   "author": "Max Braun",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "verletzt": {
+   "file": "img/verletzt.webp",
+   "author": "andreastrojak",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "netto": {
+   "file": "img/netto.webp",
+   "author": "kreetube",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "erkältet": {
+   "file": "img/erk-ltet.webp",
+   "author": "der sich den wolf tanzt",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "total": {
+   "file": "img/total.webp",
+   "author": "NASA Goddard Photo and Video",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "steif": {
+   "file": "img/steif.webp",
+   "author": "Ted Van Pelt",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "speziell": {
+   "file": "img/speziell.webp",
+   "author": "dietertitz.de",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "peinlich": {
+   "file": "img/peinlich.webp",
+   "author": "Schrift-Architekt.de",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "erlaubt": {
+   "file": "img/erlaubt.webp",
+   "author": "TagThis",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "unsicher": {
+   "file": "img/unsicher.webp",
+   "author": "le_huf",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "prima": {
+   "file": "img/prima.webp",
+   "author": "The Sasson",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "perfekt": {
+   "file": "img/perfekt.webp",
+   "author": "blumenbiene",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "üblich": {
+   "file": "img/blich.webp",
+   "author": "der sich den wolf tanzt",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "problemlos": {
+   "file": "img/problemlos.webp",
+   "author": "HDValentin",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "anstrengend": {
+   "file": "img/anstrengend.webp",
+   "author": "ss.papelian",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "überzeugt": {
+   "file": "img/berzeugt.webp",
+   "author": "gunnarsohn",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "verkehrt": {
+   "file": "img/verkehrt.webp",
+   "author": "gay in vienna",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "direkt": {
+   "file": "img/direkt.webp",
+   "author": "News Oresund",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "reich": {
+   "file": "img/reich.webp",
+   "author": "jurvetson",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "völlig": {
+   "file": "img/v-llig.webp",
+   "author": "Tomas Caspers",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "ideal": {
+   "file": "img/ideal.webp",
+   "author": "gagilas",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "wolkig": {
+   "file": "img/wolkig.webp",
+   "author": "stiefkind",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "romantisch": {
+   "file": "img/romantisch.webp",
+   "author": "frank-hl",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "zornig": {
+   "file": "img/zornig.webp",
+   "author": "Aussie~mobs",
+   "licence": "CC PDM 1.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "schlimm": {
+   "file": "img/schlimm.webp",
+   "author": "schoschie",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "renoviert": {
+   "file": "img/renoviert.webp",
+   "author": "Casey Hugelfink",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "schwanger": {
+   "file": "img/schwanger.webp",
+   "author": "nicoleta wagner",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "ungehindert": {
+   "file": "img/ungehindert.webp",
+   "author": "LoboStudio Hamburg",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "weit": {
+   "file": "img/weit.webp",
+   "author": "zeesenboot",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "arm": {
+   "file": "img/arm.webp",
+   "author": "Carlos Ebert",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "schwierig": {
+   "file": "img/schwierig.webp",
+   "author": "Breakout Basel",
+   "licence": "CC PDM 1.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "arbeitslos": {
+   "file": "img/arbeitslos.webp",
+   "author": "Marcus Sümnick",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "angeblich": {
+   "file": "img/angeblich.webp",
+   "author": "macronix",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "spannend": {
+   "file": "img/spannend.webp",
+   "author": "heipei",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "besetzt": {
+   "file": "img/besetzt.webp",
+   "author": "fubrennt",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "ungewiss": {
+   "file": "img/ungewiss.webp",
+   "author": "Otto_Friedrich45",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "rustikal": {
+   "file": "img/rustikal.webp",
+   "author": "thost",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "bereit": {
+   "file": "img/bereit.webp",
+   "author": "DLR_de",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "doof": {
+   "file": "img/doof.webp",
+   "author": "Marcus Grbac",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "ständig": {
+   "file": "img/st-ndig.webp",
+   "author": "aj82",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "stellvertretend": {
+   "file": "img/stellvertretend.webp",
+   "author": "Ivan Radic",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "still": {
+   "file": "img/still.webp",
+   "author": "kevin dooley",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "blutig": {
+   "file": "img/blutig.webp",
+   "author": "pommes king",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "kaputt": {
+   "file": "img/kaputt.webp",
+   "author": "raymond_zoller",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "sympathisch": {
+   "file": "img/sympathisch.webp",
+   "author": "shiny1jux",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "diätetisch": {
+   "file": "img/di-tetisch.webp",
+   "author": "WIFI Steiermark",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "tot": {
+   "file": "img/tot.webp",
+   "author": "Bert Kaufmann",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "eiskalt": {
+   "file": "img/eiskalt.webp",
+   "author": "Salid",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "erschöpft": {
+   "file": "img/ersch-pft.webp",
+   "author": "Joachim S",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "wunderbar": {
+   "file": "img/wunderbar.webp",
+   "author": "onnola",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "eventuell": {
+   "file": "img/eventuell.webp",
+   "author": "Triple-green",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "unabhängig": {
+   "file": "img/unabh-ngig.webp",
+   "author": "oswaId",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "bewölkt": {
+   "file": "img/bew-lkt.webp",
+   "author": "distelfliege",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "geheim": {
+   "file": "img/geheim.webp",
+   "author": "Mirck Media",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "sonnig": {
+   "file": "img/sonnig.webp",
+   "author": "marfis75",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "windig": {
+   "file": "img/windig.webp",
+   "author": "nerdwithoutglasses",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "fraglich": {
+   "file": "img/fraglich.webp",
+   "author": "",
+   "licence": "CC PDM 1.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "gelungen": {
+   "file": "img/gelungen.webp",
+   "author": "Last Hero",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "ungeduldig": {
+   "file": "img/ungeduldig.webp",
+   "author": "Wolf Gang",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "populär": {
+   "file": "img/popul-r.webp",
+   "author": "AnnaKika",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "kitschig": {
+   "file": "img/kitschig.webp",
+   "author": "dierk schaefer",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "unglaublich": {
+   "file": "img/unglaublich.webp",
+   "author": "@yakobusan Jakob Montrasio",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "unnötig": {
+   "file": "img/unn-tig.webp",
+   "author": "elschy",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "fein": {
+   "file": "img/fein.webp",
+   "author": "MCAD Library",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Apfelschorle": {
+   "file": "img/apfelschorle.webp",
+   "author": "xurde",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "unordentlich": {
+   "file": "img/unordentlich.webp",
+   "author": "Stephi 2006",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "lebenswert": {
+   "file": "img/lebenswert.webp",
+   "author": "elschy",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "roh": {
+   "file": "img/roh.webp",
+   "author": "Anton Jackson",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "schwindelig": {
+   "file": "img/schwindelig.webp",
+   "author": "die varga",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "sichtbar": {
+   "file": "img/sichtbar.webp",
+   "author": "rosalux-stiftung",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "untersagt": {
+   "file": "img/untersagt.webp",
+   "author": "Stefan-Mueller-climate",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "verspätet": {
+   "file": "img/versp-tet.webp",
+   "author": "Thomas Reincke",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "melancholisch": {
+   "file": "img/melancholisch.webp",
+   "author": "kruemmel2",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "wundervoll": {
+   "file": "img/wundervoll.webp",
+   "author": "HDValentin",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "wahnsinnig": {
+   "file": "img/wahnsinnig.webp",
+   "author": "Berlin.IckLiebeDir",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "würzig": {
+   "file": "img/w-rzig.webp",
+   "author": "Last Hero",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "wahr": {
+   "file": "img/wahr.webp",
+   "author": "reingestalter",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Jahrestreffen": {
+   "file": "img/jahrestreffen.webp",
+   "author": "KlausNahr",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "wahrscheinlich": {
+   "file": "img/wahrscheinlich.webp",
+   "author": "VIPevent",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "begrenzt": {
+   "file": "img/begrenzt.webp",
+   "author": "der sich den wolf tanzt",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "wertvoll": {
+   "file": "img/wertvoll.webp",
+   "author": "AGRONAUTI",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Präsentation": {
+   "file": "img/pr-sentation.webp",
+   "author": "DIE LINKE",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "rasant": {
+   "file": "img/rasant.webp",
+   "author": "jfgornet",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "blind": {
+   "file": "img/blind.webp",
+   "author": "jumpinjimmyjava",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "simpel": {
+   "file": "img/simpel.webp",
+   "author": "Kim van Velzen",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "wild": {
+   "file": "img/wild.webp",
+   "author": "kevin dooley",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Spezialität": {
+   "file": "img/spezialit-t.webp",
+   "author": "Bernt Rostad",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Kontakt": {
+   "file": "img/kontakt.webp",
+   "author": "sludgegulper",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "chaotisch": {
+   "file": "img/chaotisch.webp",
+   "author": "Breakout Basel",
+   "licence": "CC PDM 1.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "clever": {
+   "file": "img/clever.webp",
+   "author": "liquene",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Schicksal": {
+   "file": "img/schicksal.webp",
+   "author": "rosalux-stiftung",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "endgültig": {
+   "file": "img/endg-ltig.webp",
+   "author": "Rosmarie Voegtli",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "essbar": {
+   "file": "img/essbar.webp",
+   "author": "Rolf Dietrich Brecher",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Schläger": {
+   "file": "img/schl-ger.webp",
+   "author": "gravitat-OFF",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "finster": {
+   "file": "img/finster.webp",
+   "author": "nickgraywfu",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Krankheit": {
+   "file": "img/krankheit.webp",
+   "author": "Filipe Dâmaso Saraiva",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "gesetzlich": {
+   "file": "img/gesetzlich.webp",
+   "author": "library_mistress",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "anormal": {
+   "file": "img/anormal.webp",
+   "author": "jikatu",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "heimlich": {
+   "file": "img/heimlich.webp",
+   "author": "Kathleen Tyler Conklin",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "meisten": {
+   "file": "img/meisten.webp",
+   "author": "Wendelin Jacober",
+   "licence": "CC CC0 1.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Schulzeit": {
+   "file": "img/schulzeit.webp",
+   "author": "michael.berlin",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Süßigkeit": {
+   "file": "img/s-igkeit.webp",
+   "author": "Alexander Samoylyk",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Segler": {
+   "file": "img/segler.webp",
+   "author": "Marcus Meissner",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Sekretariat": {
+   "file": "img/sekretariat.webp",
+   "author": "smowblog",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "künstlerisch": {
+   "file": "img/k-nstlerisch.webp",
+   "author": "Pixelteufel",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Sitzplatz": {
+   "file": "img/sitzplatz.webp",
+   "author": "blumenbiene",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Sportschuh": {
+   "file": "img/sportschuh.webp",
+   "author": "ccnull.de Bilddatenbank",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "original": {
+   "file": "img/original.webp",
+   "author": "eevblog",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "erstaunlich": {
+   "file": "img/erstaunlich.webp",
+   "author": "@yakobusan Jakob Montrasio",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Aufforderung": {
+   "file": "img/aufforderung.webp",
+   "author": "Piano Piano!",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Spielekonsole": {
+   "file": "img/spielekonsole.webp",
+   "author": "stiefkind",
+   "licence": "CC CC0 1.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "scheinbar": {
+   "file": "img/scheinbar.webp",
+   "author": "Wam Kat",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "alkoholfrei": {
+   "file": "img/alkoholfrei.webp",
+   "author": "Ozchin",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Arztbesuch": {
+   "file": "img/arztbesuch.webp",
+   "author": "Stefan-Mueller-climate",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "skeptisch": {
+   "file": "img/skeptisch.webp",
+   "author": "rauter25",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Sportart": {
+   "file": "img/sportart.webp",
+   "author": "Robert Lender",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Bauchschmerzen": {
+   "file": "img/bauchschmerzen.webp",
+   "author": "ccnull.de Bilddatenbank",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "steil": {
+   "file": "img/steil.webp",
+   "author": "sylvar",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "tierisch": {
+   "file": "img/tierisch.webp",
+   "author": "Reimfee",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Hustensaft": {
+   "file": "img/hustensaft.webp",
+   "author": "bebal",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "nonverbal": {
+   "file": "img/nonverbal.webp",
+   "author": "gordon.milligan",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Anweisung": {
+   "file": "img/anweisung.webp",
+   "author": "henrikbeckerkoeln",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "farbenfroh": {
+   "file": "img/farbenfroh.webp",
+   "author": "onnola",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "uncool": {
+   "file": "img/uncool.webp",
+   "author": "jaygooby",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Kopfschmerzen": {
+   "file": "img/kopfschmerzen.webp",
+   "author": "Rolf Dietrich Brecher",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "gelegentlich": {
+   "file": "img/gelegentlich.webp",
+   "author": "horax zeigt hier",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "ungewöhnlich": {
+   "file": "img/ungew-hnlich.webp",
+   "author": "dierk schaefer",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "vergeblich": {
+   "file": "img/vergeblich.webp",
+   "author": "horax zeigt hier",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "zerrissen": {
+   "file": "img/zerrissen.webp",
+   "author": "dierk schaefer",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Nelke": {
+   "file": "img/nelke.webp",
+   "author": "prilfish",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "zeitlos": {
+   "file": "img/zeitlos.webp",
+   "author": "Thomas Gartz",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Stockwerk": {
+   "file": "img/stockwerk.webp",
+   "author": "andreas_fischler",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "begehrt": {
+   "file": "img/begehrt.webp",
+   "author": "gruenenrw",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "bürgerlich": {
+   "file": "img/b-rgerlich.webp",
+   "author": "dierk schaefer",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Studierende": {
+   "file": "img/studierende.webp",
+   "author": "tottr",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "fällig": {
+   "file": "img/f-llig.webp",
+   "author": "bjoern",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "fern": {
+   "file": "img/fern.webp",
+   "author": "Bernard Spragg",
+   "licence": "CC CC0 1.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Stummfilm": {
+   "file": "img/stummfilm.webp",
+   "author": "apfelauge",
+   "licence": "CC CC0 1.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Tarif": {
+   "file": "img/tarif.webp",
+   "author": "pilllpat (agence eureka)",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "unerwartet": {
+   "file": "img/unerwartet.webp",
+   "author": "Scoobay",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "schweizerdeutsch": {
+   "file": "img/schweizerdeutsch.webp",
+   "author": "der sich den wolf tanzt",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "symbolisch": {
+   "file": "img/symbolisch.webp",
+   "author": "Stefan-Mueller-climate",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Spülmaschine": {
+   "file": "img/sp-lmaschine.webp",
+   "author": "Cala3005",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "bilingual": {
+   "file": "img/bilingual.webp",
+   "author": "bobbsled",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "wünschenswert": {
+   "file": "img/w-nschenswert.webp",
+   "author": "kristian heidenhof",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Trattoria": {
+   "file": "img/trattoria.webp",
+   "author": "BeauBazar",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Apartment": {
+   "file": "img/apartment.webp",
+   "author": "longlostcousin",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Pfad": {
+   "file": "img/pfad.webp",
+   "author": "WALDEMAR MERGER | fotografie & design",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "kinderleicht": {
+   "file": "img/kinderleicht.webp",
+   "author": "imke.sta",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "zusätzlich": {
+   "file": "img/zus-tzlich.webp",
+   "author": "baynado1978",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Übernachtung": {
+   "file": "img/bernachtung.webp",
+   "author": "Baumwipfelpfad",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Übersetzung": {
+   "file": "img/bersetzung.webp",
+   "author": "Max Braun",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Pflaume": {
+   "file": "img/pflaume.webp",
+   "author": "陈霆, Ting Chen, Wing",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Vermieterin": {
+   "file": "img/vermieterin.webp",
+   "author": "bitpage",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Glückwunsch": {
+   "file": "img/gl-ckwunsch.webp",
+   "author": "Werkheim",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Unterkunft": {
+   "file": "img/unterkunft.webp",
+   "author": "Petra_Sitte_MdB",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Samstagabend": {
+   "file": "img/samstagabend.webp",
+   "author": "Michaela-W",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Unterrichtszeit": {
+   "file": "img/unterrichtszeit.webp",
+   "author": "",
+   "licence": "CC CC0 1.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Pudding": {
+   "file": "img/pudding.webp",
+   "author": "randomduck",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Altbauwohnung": {
+   "file": "img/altbauwohnung.webp",
+   "author": "ThomasKohler",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Vergangenheit": {
+   "file": "img/vergangenheit.webp",
+   "author": "KrzysztofTe Foto Blog",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Bewohner": {
+   "file": "img/bewohner.webp",
+   "author": "Ivan Radic",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Putzfrau": {
+   "file": "img/putzfrau.webp",
+   "author": "Buskers Bern",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Verkehrsmittel": {
+   "file": "img/verkehrsmittel.webp",
+   "author": "dietollevonlioe",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "dreckig": {
+   "file": "img/dreckig.webp",
+   "author": "mkniebes",
+   "licence": "CC CC0 1.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Vermutung": {
+   "file": "img/vermutung.webp",
+   "author": "noniq",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Wohnform": {
+   "file": "img/wohnform.webp",
+   "author": "flöschen",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "hitzig": {
+   "file": "img/hitzig.webp",
+   "author": "Genista",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Verpflegung": {
+   "file": "img/verpflegung.webp",
+   "author": "igmetallschliersee",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Verwaltung": {
+   "file": "img/verwaltung.webp",
+   "author": "kimbareimer",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Referat": {
+   "file": "img/referat.webp",
+   "author": "radiofabrik",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "poetisch": {
+   "file": "img/poetisch.webp",
+   "author": "iClassicalCom",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Respekt": {
+   "file": "img/respekt.webp",
+   "author": "7C0",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "handwerklich": {
+   "file": "img/handwerklich.webp",
+   "author": "horax zeigt hier",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Schlagsahne": {
+   "file": "img/schlagsahne.webp",
+   "author": "Huluvu424242",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Schmutz": {
+   "file": "img/schmutz.webp",
+   "author": "barefoot_anke",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Vorbereitung": {
+   "file": "img/vorbereitung.webp",
+   "author": "DLR_de",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "genügend": {
+   "file": "img/gen-gend.webp",
+   "author": "Wam Kat",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Feierabend": {
+   "file": "img/feierabend.webp",
+   "author": "liebeslakritze",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Schönheit": {
+   "file": "img/sch-nheit.webp",
+   "author": "Scarygami",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "VR-Brille": {
+   "file": "img/vr-brille.webp",
+   "author": "DLR_next",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Sitz": {
+   "file": "img/sitz.webp",
+   "author": "Polybert49",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Perfekt": {
+   "file": "img/perfekt.webp",
+   "author": "blumenbiene",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Statistik": {
+   "file": "img/statistik.webp",
+   "author": "trine.syvertsen",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Wanderin": {
+   "file": "img/wanderin.webp",
+   "author": "Kris Krug",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Spieß": {
+   "file": "img/spie.webp",
+   "author": "blumenbiene",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Werbeagentur": {
+   "file": "img/werbeagentur.webp",
+   "author": "e-ole4",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Job": {
+   "file": "img/job.webp",
+   "author": "Ү",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Stadtmensch": {
+   "file": "img/stadtmensch.webp",
+   "author": "Johnny Malmedy",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Stadtteil": {
+   "file": "img/stadtteil.webp",
+   "author": "Wimox",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Sekretärin": {
+   "file": "img/sekret-rin.webp",
+   "author": "Tim Reckmann | a59.de",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "ungeliebt": {
+   "file": "img/ungeliebt.webp",
+   "author": "Scoobay",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Statue": {
+   "file": "img/statue.webp",
+   "author": "ringk",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Zeitplan": {
+   "file": "img/zeitplan.webp",
+   "author": "spdbw",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Anruf": {
+   "file": "img/anruf.webp",
+   "author": "anselmziegler",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Stufe": {
+   "file": "img/stufe.webp",
+   "author": "seeweb",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Zugfahrt": {
+   "file": "img/zugfahrt.webp",
+   "author": "pixel.fabian",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "übersichtlich": {
+   "file": "img/bersichtlich.webp",
+   "author": "bebal",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Anschluss": {
+   "file": "img/anschluss.webp",
+   "author": "kongressmedia",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Snack": {
+   "file": "img/snack.webp",
+   "author": "toehk",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Zugverbindung": {
+   "file": "img/zugverbindung.webp",
+   "author": "dustpuppy",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Straßenlampe": {
+   "file": "img/stra-enlampe.webp",
+   "author": "ThomasKohler",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Zuhause": {
+   "file": "img/zuhause.webp",
+   "author": "schoschie",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Zuhörer": {
+   "file": "img/zuh-rer.webp",
+   "author": "DLR_de",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Attraktion": {
+   "file": "img/attraktion.webp",
+   "author": "T.Kiya",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Festspiel": {
+   "file": "img/festspiel.webp",
+   "author": "marfis75",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "abgeschlossen": {
+   "file": "img/abgeschlossen.webp",
+   "author": "SkodaPortal",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Zulassung": {
+   "file": "img/zulassung.webp",
+   "author": "Plusea",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Händlerin": {
+   "file": "img/h-ndlerin.webp",
+   "author": "https://d-nb.info/gnd/116167343",
+   "licence": "CC PDM 1.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Treppenhaus": {
+   "file": "img/treppenhaus.webp",
+   "author": "opyh",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Kulturfestival": {
+   "file": "img/kulturfestival.webp",
+   "author": "pellesten",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Umgang": {
+   "file": "img/umgang.webp",
+   "author": "dierk schaefer",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "informativ": {
+   "file": "img/informativ.webp",
+   "author": "Umbrela Verde",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Stollen": {
+   "file": "img/stollen.webp",
+   "author": "sludgegulper",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Umleitung": {
+   "file": "img/umleitung.webp",
+   "author": "mickeysucks",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Uniform": {
+   "file": "img/uniform.webp",
+   "author": "West Midlands Police",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Ware": {
+   "file": "img/ware.webp",
+   "author": "David Jackmanson",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "arrogant": {
+   "file": "img/arrogant.webp",
+   "author": "Patrick Hoesly",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Upcycling": {
+   "file": "img/upcycling.webp",
+   "author": "karenblakeman",
+   "licence": "CC CC0 1.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "erneut": {
+   "file": "img/erneut.webp",
+   "author": "Mehr Demokratie e.V",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Zuschauerin": {
+   "file": "img/zuschauerin.webp",
+   "author": "wmfra",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Vase": {
+   "file": "img/vase.webp",
+   "author": "rgieseking",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Filmmusik": {
+   "file": "img/filmmusik.webp",
+   "author": "iClassicalCom",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Verkaufsraum": {
+   "file": "img/verkaufsraum.webp",
+   "author": "audiamo",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Vertretung": {
+   "file": "img/vertretung.webp",
+   "author": "nagerw",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Vorhaben": {
+   "file": "img/vorhaben.webp",
+   "author": "sludgegulper",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Förderung": {
+   "file": "img/f-rderung.webp",
+   "author": "ChemieBW",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Laden": {
+   "file": "img/laden.webp",
+   "author": "sludgegulper",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "erschreckend": {
+   "file": "img/erschreckend.webp",
+   "author": "vobebis",
+   "licence": "CC CC0 1.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Klamotten": {
+   "file": "img/klamotten.webp",
+   "author": "Genista",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Villa": {
+   "file": "img/villa.webp",
+   "author": "Sabrina Campagna Live Music Photographer",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Forum": {
+   "file": "img/forum.webp",
+   "author": "MDGovpics",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Vollmilch": {
+   "file": "img/vollmilch.webp",
+   "author": "www.schoko-riegel.com",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Vorschrift": {
+   "file": "img/vorschrift.webp",
+   "author": "R e a l i t ä t",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Weblog": {
+   "file": "img/weblog.webp",
+   "author": "Mike Licht, NotionsCapital.com",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Pulli": {
+   "file": "img/pulli.webp",
+   "author": "Stefano Mecchia",
+   "licence": "CC BY 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Freundschaft": {
+   "file": "img/freundschaft.webp",
+   "author": "sludgegulper",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Frühjahr": {
+   "file": "img/fr-hjahr.webp",
+   "author": "labormikro",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Würde": {
+   "file": "img/w-rde.webp",
+   "author": "SPÖ Presse und Kommunikation",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  },
+  "Bademode": {
+   "file": "img/bademode.webp",
+   "author": "Risager",
+   "licence": "CC BY-SA 2.0",
+   "source": "commons",
+   "v": "20261216"
+  }
+ }
+}
