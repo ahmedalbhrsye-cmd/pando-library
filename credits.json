@@ -1,550 +1,95 @@
 {
- "v": "20261219",
+ "v": "20261220",
  "words": {
-  "Abendessen": {
-   "author": "Wikiuka",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Abendessen_Teilnehmer_WLB_2023_Restaurant_Charmant,_Hamburg_02.jpg"
-  },
-  "Absperrung": {
-   "author": "liebeslakritze",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/8069051@N06/5723751103"
-  },
-  "Akademie": {
-   "author": "digital cat ",
+  "aufmerksam": {
+   "author": "blumenbiene",
    "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/14646075@N03/2625858282"
-  },
-  "Alligator": {
-   "author": "Daniel Schwen",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:FL_Alligator_1.jpg"
-  },
-  "Altbauwohnung": {
-   "author": "ThomasKohler",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/28077296@N02/8599016480"
-  },
-  "Apartment": {
-   "author": "longlostcousin",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/67469019@N00/3156625773"
-  },
-  "Arbeitsalltag": {
-   "author": "Fink&Fuchs",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/44682058@N02/7164343158"
-  },
-  "Ast": {
-   "author": "böhringer friedrich",
-   "licence": "CC BY-SA 2.5",
-   "source": "https://commons.wikimedia.org/wiki/File:Astwuchs.JPG"
-  },
-  "Astronaut": {
-   "author": "NASA",
-   "licence": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Bruce_McCandless_II_during_EVA_in_1984.jpg"
-  },
-  "Atmosphäre": {
-   "author": "Astro_Alex",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/72482589@N07/44488772835"
-  },
-  "Bademantel": {
-   "author": "ThomasKohler",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/28077296@N02/4441260675"
-  },
-  "Bademode": {
-   "author": "Risager",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/68978695@N00/4007542296"
-  },
-  "Bar": {
-   "author": "Sam Howzit",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/12508217@N08/9090990028"
-  },
-  "Bass": {
-   "author": "jadepalmer",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/40285424@N08/6584949945"
-  },
-  "Bauchschmerzen": {
-   "author": "ccnull.de Bilddatenbank",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/115225894@N07/54450153771"
-  },
-  "Bauwagen": {
-   "author": "def110",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/26936994@N04/2962285291"
-  },
-  "Bergstation": {
-   "author": "Polybert49",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/69460501@N04/11309316366"
-  },
-  "Bäuerin": {
-   "author": "Knipser810",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/9825339@N04/4783405425"
-  },
-  "Denkmal": {
-   "author": "Wendelin Jacober",
-   "licence": "CC CC0 1.0",
-   "source": "https://www.flickr.com/photos/91619724@N04/19051847062"
-  },
-  "Drohne": {
-   "author": "michael pollak",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/22294215@N06/16779533556"
-  },
-  "Einzelzimmer": {
-   "author": "Hotel Alt-Connewitz",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/73409054@N08/8877668848"
-  },
-  "Eis": {
-   "author": "Canuma",
-   "licence": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Nahaufnahme_Eis_(1).jpg"
-  },
-  "Familie": {
-   "author": "Eric Ward",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Family_Portrait.jpg"
-  },
-  "Fassade": {
-   "author": "Hokeyrocks",
-   "licence": "CC CC0 1.0",
-   "source": "https://www.flickr.com/photos/75834352@N00/8785281518"
-  },
-  "Fliege": {
-   "author": "daniel.schiersner",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/127269296@N06/15833426910"
-  },
-  "Flüssigkeit": {
-   "author": "DFSB DE",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/72487198@N00/35301695665"
-  },
-  "Fotografin": {
-   "author": "Zentralbibliothek Zürich, Graphische Sammlung und Fotoarchiv",
-   "licence": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Zentralbibliothek_Z%C3%BCrich_-_Fotografin_in_Z%C3%BCrich_-_991057936499705501.jpg"
-  },
-  "Fuß": {
-   "author": "Aleser",
-   "licence": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Grown_man%27s_feet_2.jpg"
-  },
-  "Gadget": {
-   "author": "Glutnix",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/41894168820@N01/84294702"
-  },
-  "Gasse": {
-   "author": "magnetismus",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/64550890@N06/8382301682"
-  },
-  "Geld": {
-   "author": "Avij ( talk · contribs )",
-   "licence": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes_(cropped).jpg"
-  },
-  "Glas": {
-   "author": "Wolfgang Sauber",
-   "licence": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:MANA_-_Glas_5.jpg"
-  },
-  "Graffito": {
-   "author": "gruntzooki",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/37996580417@N01/51432055498"
-  },
-  "Grenzkontrolle": {
-   "author": "arne.list",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/21914065@N05/3148656022"
-  },
-  "Großmutter": {
-   "author": "Unknown artist scanned by and courtesy of Elekes Andor",
-   "licence": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Die_Grossmutter_im_Kreise_ihrer_Enkel_von_Franz_Hoffmann_(Zweite_Auflage)_Wilhelm_Nitzschke_Stuttgart_(1).tiff"
-  },
-  "Hafen": {
-   "author": "Tiesse",
-   "licence": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:PorticcioloCedas.jpg"
-  },
-  "Hand": {
-   "author": "Basile Morin",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Eurasian_tree_sparrows_feeding_from_the_hand_in_Ueno_Park,_Tokyo,_Japan.jpg"
-  },
-  "Hauswand": {
-   "author": "Kurt Stocker",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/187672360@N06/50549448333"
-  },
-  "Hochseilgarten": {
-   "author": "themonnie",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/24106630@N05/2494978027"
-  },
-  "Hochwasser": {
-   "author": "robert_hornung",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/43724374@N05/36148085192"
-  },
-  "Hubschrauber": {
-   "author": "Hadhuey at German Wikipedia",
-   "licence": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:1993-07_D%C3%A4nemark_Seaking_b.jpg"
-  },
-  "Händlerin": {
-   "author": "https://d-nb.info/gnd/116167343",
-   "licence": "CC PDM 1.0",
-   "source": "https://www.europeana.eu/item/995/item_HY7QJJU3EPM42J3VIGTXMN5DAY3PUVLU?utm_source=api&utm_medium=api&utm_campaign=dialialika"
-  },
-  "Immobilie": {
-   "author": "Zeitfixierer",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/33312196@N00/382986773"
-  },
-  "Impro-Theater": {
-   "author": "dhaun",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/64738120@N00/16371232663"
-  },
-  "Instrument": {
-   "author": "James Webb Space Telescope",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/50785054@N03/5436284911"
-  },
-  "Jugend": {
-   "author": "Alagich Katya",
-   "licence": "CC BY 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Teenagers_in_Moscow.jpg"
-  },
-  "Kaffeehaus": {
-   "author": "woozie2010",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/46405670@N07/4999151912"
-  },
-  "Kandidat": {
-   "author": "linksfraktion",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/54639760@N08/31057780301"
-  },
-  "Kandidatin": {
-   "author": "JUSO Schweiz",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/34845927@N06/3559451984"
-  },
-  "Kartei": {
-   "author": "No machine-readable author provided. Joho345 assumed (based on copyright claims).",
-   "licence": "CC BY-SA 2.5",
-   "source": "https://commons.wikimedia.org/wiki/File:Karteikasten.jpg"
-  },
-  "Kasse": {
-   "author": "User:Mattes",
-   "licence": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Florence_-_Giotto%27s_Bell_Tower_-_Cash_desk.jpg"
-  },
-  "Kaufhaus": {
-   "author": "Ansgar Koreng",
-   "licence": "CC BY-SA 3.0 de",
-   "source": "https://commons.wikimedia.org/wiki/File:Kaufhaus_Jona%C3%9F.jpg"
-  },
-  "Kindheit": {
-   "author": "Region-Villach",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/68094886@N02/34429343522"
-  },
-  "Klassenfahrt": {
-   "author": "ThomasKohler",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/28077296@N02/5982674050"
-  },
-  "Kleiderschrank": {
-   "author": "Bicycle Bob",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/81012549@N00/872050051"
-  },
-  "Kleingeld": {
-   "author": "Christoph Scholz",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/140988606@N08/34346179335"
-  },
-  "Knospe": {
-   "author": "marfis75",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/45409431@N00/51949350867"
-  },
-  "Koch": {
-   "author": "Shealeah Craighead",
-   "licence": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Cookers_in_the_White_House_kitchen.jpg"
-  },
-  "Krankenschwester": {
-   "author": "ccnull.de Bilddatenbank",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/115225894@N07/54333864355"
-  },
-  "Krankenversicherungskarte": {
-   "author": "Christoph Hoffmann",
-   "licence": "CC BY-SA 2.0 de",
-   "source": "https://commons.wikimedia.org/wiki/File:Europ%C3%A4ische_Krankenversicherungskarte_(Vorderseite).jpg"
-  },
-  "Kunstobjekt": {
-   "author": "JogiBaer2",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/50443537@N02/5023166607"
-  },
-  "Laden": {
-   "author": "sludgegulper",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/28179929@N08/2978128573"
-  },
-  "Lampion": {
-   "author": "Vincent_AF",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/25704219@N04/5086169638"
-  },
-  "Landschaft": {
-   "author": "David Schiersner",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/27280854@N03/10732727256"
-  },
-  "Lehm": {
-   "author": "Kaspar1892",
-   "licence": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Wiedenbr%C3%BCck_Erdschichten.jpg"
-  },
-  "Lernende": {
-   "author": "forumbildig",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/160200532@N02/26969184178"
-  },
-  "Lkw": {
-   "author": "sludgegulper",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/28179929@N08/3830639351"
-  },
-  "Lokführer": {
-   "author": "michelhuhardeaux",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/52086447@N00/4845658093"
-  },
-  "Marathon": {
-   "author": "infomatique",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/80824546@N00/5806160870"
-  },
-  "Meerschweinchen": {
-   "author": "Petra Karstedt (= PetraK ; www.Tiermotive.de)",
-   "licence": "CC BY-SA 2.0 de",
-   "source": "https://commons.wikimedia.org/wiki/File:Wildmeerschweinchen-06.jpg"
-  },
-  "Mittagessen": {
-   "author": "Brücke-Osteuropa",
-   "licence": "CC0",
-   "source": "https://commons.wikimedia.org/wiki/File:S%C3%A4chsischer_Sauerbraten.jpg"
-  },
-  "Märchenschloss": {
-   "author": "Genista",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/50457550@N00/3367405539"
-  },
-  "Nachbarschaft": {
-   "author": "ehststadtbilder",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/78289977@N06/7909412854"
-  },
-  "Nachtwächter": {
-   "author": "dierk schaefer",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/26480501@N06/9570346097"
-  },
-  "Nelke": {
-   "author": "prilfish",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/37707866@N00/9234020226"
-  },
-  "Obdachlose": {
-   "author": "andreastrojak",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/134928025@N05/33360132988"
-  },
-  "Oldtimer": {
-   "author": "Fotoffigrafie",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/87418233@N06/8032729070"
-  },
-  "Orange": {
-   "author": "Evan-Amos",
-   "licence": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Orange-Fruit-Pieces.jpg"
-  },
-  "Otter": {
-   "author": "Bernard-Boehne",
-   "licence": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Loutre_des_pyrenees_baronnies_2004.jpg"
-  },
-  "PC": {
-   "author": "njt1982",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/95494005@N00/285842826"
-  },
-  "Pfad": {
-   "author": "WALDEMAR MERGER | fotografie & design",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/14836265@N03/5428336822"
-  },
-  "Pflaume": {
-   "author": "陈霆, Ting Chen, Wing",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/98862796@N00/7772797130"
-  },
-  "Picknick": {
-   "author": "Eugen Klimsch",
-   "licence": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Eugen_Klimsch_Das_Picknick_1894.jpg"
-  },
-  "Protestaktion": {
-   "author": "Mehr Demokratie e.V",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/77383812@N06/32551585590"
-  },
-  "Rap": {
-   "author": "Antonio Rull",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/10497479@N08/7490217164"
-  },
-  "Regenjacke": {
-   "author": "Member of Samirclan Duisburg",
-   "licence": "CC PDM 1.0",
-   "source": "https://www.flickr.com/photos/203805158@N06/55164714909"
-  },
-  "Rennpferd": {
-   "author": "Ivan Radic",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/26344495@N05/49084202221"
-  },
-  "Renovierung": {
-   "author": "alexanderferdinand",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/80234356@N04/14014959351"
-  },
-  "Rentnerin": {
-   "author": "x.huebner",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/199843594@N07/53642924170"
-  },
-  "Ritter": {
-   "author": "Ivan Radic",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/26344495@N05/49477700782"
-  },
-  "Rüstung": {
-   "author": "avatar-1",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/74511102@N00/20153614298"
-  },
-  "Saxofon": {
-   "author": "Ladabohac",
-   "licence": "CC0",
-   "source": "https://commons.wikimedia.org/wiki/File:Saxofon_v_Expedi%C4%8Dn%C3%AD_klubovn%C4%9B.jpg"
-  },
-  "Schaffnerin": {
-   "author": "Piratenpartei Heilbronn",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/58604947@N07/5512783746"
-  },
-  "Schauspielerin": {
-   "author": "VIPevent",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/95704119@N08/18666826952"
-  },
-  "Schlagsahne": {
-   "author": "Huluvu424242",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/45308049@N07/7184291308"
-  },
-  "Schmutz": {
-   "author": "barefoot_anke",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/33085854@N07/4866622033"
-  },
-  "Schüssel": {
-   "author": "Bertramz",
-   "licence": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Gdah1.jpg"
-  },
-  "Segler": {
-   "author": "Marcus Meissner",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/39981541@N00/14237771792"
-  },
-  "Sekretärin": {
-   "author": "Tim Reckmann | a59.de",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/115225894@N07/14185537861"
+   "source": "https://www.flickr.com/photos/47439717@N05/8469334816"
   },
   "Silvester": {
    "author": "Marcel Berkmann",
    "licence": "CC BY-SA 2.0",
    "source": "https://www.flickr.com/photos/58144011@N02/5494725231"
   },
-  "Solistin": {
-   "author": "Jürg Vollmer",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/38991455@N08/5531815544"
-  },
-  "Sommer": {
-   "author": "Luc Viatour",
-   "licence": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Field_Hamois_Belgium_Luc_Viatour.jpg"
-  },
-  "Sportkleidung": {
-   "author": "ccnull.de Bilddatenbank",
+  "engagiert": {
+   "author": "Kohle erSetzen!",
    "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/115225894@N07/54553749943"
+   "source": "https://www.flickr.com/photos/155335093@N08/47944184771"
+  },
+  "stumm": {
+   "author": "kadluba",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/38235150@N00/2040567573"
+  },
+  "flüssig": {
+   "author": "Schrottperlen",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/97164612@N00/7956156884"
+  },
+  "verheiratet": {
+   "author": "helmi099",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/80663670@N03/13625242035"
+  },
+  "stürmisch": {
+   "author": "Max Braun",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/72645106@N00/40144043"
+  },
+  "wolkig": {
+   "author": "stiefkind",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/52924836@N00/5508316743"
+  },
+  "rustikal": {
+   "author": "thost",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/48474682@N00/2779326940"
+  },
+  "still": {
+   "author": "kevin dooley",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/12836528@N00/3325768784"
+  },
+  "kaputt": {
+   "author": "raymond_zoller",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/98479469@N00/4037943762"
+  },
+  "sonnig": {
+   "author": "marfis75",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/45409431@N00/32056021200"
+  },
+  "schwindelig": {
+   "author": "die varga",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/74339172@N04/6882098008"
+  },
+  "Segler": {
+   "author": "Marcus Meissner",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/39981541@N00/14237771792"
   },
   "Sportschuh": {
    "author": "ccnull.de Bilddatenbank",
    "licence": "CC BY 2.0",
    "source": "https://www.flickr.com/photos/115225894@N07/54398590357"
   },
-  "Stadtführung": {
-   "author": "tm-md",
+  "Bauchschmerzen": {
+   "author": "ccnull.de Bilddatenbank",
    "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/28224460@N00/2593870788"
+   "source": "https://www.flickr.com/photos/115225894@N07/54450153771"
   },
-  "Stadtteil": {
-   "author": "Wimox",
+  "farbenfroh": {
+   "author": "onnola",
    "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/27885312@N02/5209151028"
+   "source": "https://www.flickr.com/photos/30845644@N04/34334833924"
   },
-  "Stall": {
-   "author": "Martina Nolte",
-   "licence": "CC BY-SA 3.0 de",
-   "source": "https://commons.wikimedia.org/wiki/File:2013-05-03_Fotoflug_Leer_Papenburg_DSCF6865.jpg"
-  },
-  "Statue": {
-   "author": "ringk",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/59772965@N00/188994166"
-  },
-  "Strandbar": {
-   "author": "Polybert49",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/69460501@N04/7759238566"
+  "Nelke": {
+   "author": "prilfish",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/37707866@N00/9234020226"
   },
   "Studierende": {
    "author": "tottr",
@@ -556,65 +101,30 @@
    "licence": "CC CC0 1.0",
    "source": "https://www.flickr.com/photos/35866663@N06/4548746614"
   },
-  "Taxifahrt": {
-   "author": "GillyBerlin",
+  "Apartment": {
+   "author": "longlostcousin",
    "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/92748110@N00/6848305613"
+   "source": "https://www.flickr.com/photos/67469019@N00/3156625773"
   },
-  "Torbogen": {
-   "author": "JLPC",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:EgliseBerneuil.jpg"
-  },
-  "Treppenhaus": {
-   "author": "opyh",
+  "Pfad": {
+   "author": "WALDEMAR MERGER | fotografie & design",
    "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/34219251@N08/3242175705"
+   "source": "https://www.flickr.com/photos/14836265@N03/5428336822"
   },
-  "Turm": {
-   "author": "Wolfgang Pehlemann",
-   "licence": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Towers_Munich_Petueltunnel_Olympia-Toren_BMW-Hoofdkantoor_muurwerk_en_staaltoren_lucht_afzuigen_uit_tunnel_via_schoorsteen_Luc_Deleu_Foto_2005_Wolfgang_Pehlemann_Wiesbaden_PICT0067.jpg"
-  },
-  "Turnier": {
-   "author": "gerriet",
+  "Übernachtung": {
+   "author": "Baumwipfelpfad",
    "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/93333720@N00/3578576894"
+   "source": "https://www.flickr.com/photos/85454375@N04/29868440732"
   },
-  "Uniform": {
-   "author": "West Midlands Police",
+  "Pflaume": {
+   "author": "陈霆, Ting Chen, Wing",
    "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/61718807@N07/8369712413"
+   "source": "https://www.flickr.com/photos/98862796@N00/7772797130"
   },
-  "Upcycling": {
-   "author": "karenblakeman",
-   "licence": "CC CC0 1.0",
-   "source": "https://www.flickr.com/photos/11569642@N00/16842046805"
-  },
-  "VR-Brille": {
-   "author": "DLR_next",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://www.flickr.com/photos/143220073@N04/48879129433"
-  },
-  "Vase": {
-   "author": "rgieseking",
+  "Altbauwohnung": {
+   "author": "ThomasKohler",
    "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/65261618@N02/20827475258"
-  },
-  "Velo": {
-   "author": "MIKI Yoshihito",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/7940758@N07/5839515696"
-  },
-  "Ventilator": {
-   "author": "Berthold Werner",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Ventilator_BW_2026-06-19_16-42-30_stack.jpg"
-  },
-  "Verkaufsraum": {
-   "author": "audiamo",
-   "licence": "CC BY 2.0",
-   "source": "https://www.flickr.com/photos/37961741@N06/3490389993"
+   "source": "https://www.flickr.com/photos/28077296@N02/8599016480"
   },
   "Verkehrsmittel": {
    "author": "dietollevonlioe",
@@ -626,25 +136,605 @@
    "licence": "CC BY 2.0",
    "source": "https://www.flickr.com/photos/121752523@N05/13504169905"
   },
+  "Schlagsahne": {
+   "author": "Huluvu424242",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/45308049@N07/7184291308"
+  },
+  "Schmutz": {
+   "author": "barefoot_anke",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/33085854@N07/4866622033"
+  },
+  "VR-Brille": {
+   "author": "DLR_next",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/143220073@N04/48879129433"
+  },
+  "Stadtteil": {
+   "author": "Wimox",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/27885312@N02/5209151028"
+  },
+  "Sekretärin": {
+   "author": "Tim Reckmann | a59.de",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/115225894@N07/14185537861"
+  },
+  "Statue": {
+   "author": "ringk",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/59772965@N00/188994166"
+  },
+  "Zuhörer": {
+   "author": "DLR_de",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/48213136@N06/9871803223"
+  },
+  "Händlerin": {
+   "author": "https://d-nb.info/gnd/116167343",
+   "licence": "CC PDM 1.0",
+   "source": "https://www.europeana.eu/item/995/item_HY7QJJU3EPM42J3VIGTXMN5DAY3PUVLU?utm_source=api&utm_medium=api&utm_campaign=dialialika"
+  },
+  "Treppenhaus": {
+   "author": "opyh",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/34219251@N08/3242175705"
+  },
+  "Uniform": {
+   "author": "West Midlands Police",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/61718807@N07/8369712413"
+  },
+  "Upcycling": {
+   "author": "karenblakeman",
+   "licence": "CC CC0 1.0",
+   "source": "https://www.flickr.com/photos/11569642@N00/16842046805"
+  },
+  "Vase": {
+   "author": "rgieseking",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/65261618@N02/20827475258"
+  },
+  "Verkaufsraum": {
+   "author": "audiamo",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/37961741@N06/3490389993"
+  },
+  "Laden": {
+   "author": "sludgegulper",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/28179929@N08/2978128573"
+  },
   "Villa": {
    "author": "Sabrina Campagna Live Music Photographer",
    "licence": "CC BY 2.0",
    "source": "https://www.flickr.com/photos/8314403@N03/2966365363"
+  },
+  "Bademode": {
+   "author": "Risager",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/68978695@N00/4007542296"
+  },
+  "Graffito": {
+   "author": "gruntzooki",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/37996580417@N01/51432055498"
+  },
+  "Sportkleidung": {
+   "author": "ccnull.de Bilddatenbank",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/115225894@N07/54553749943"
+  },
+  "Grenzkontrolle": {
+   "author": "arne.list",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/21914065@N05/3148656022"
+  },
+  "Hauswand": {
+   "author": "Kurt Stocker",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/187672360@N06/50549448333"
+  },
+  "Hochwasser": {
+   "author": "robert_hornung",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/43724374@N05/36148085192"
+  },
+  "Impro-Theater": {
+   "author": "dhaun",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/64738120@N00/16371232663"
+  },
+  "Kandidat": {
+   "author": "linksfraktion",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/54639760@N08/31057780301"
+  },
+  "Kandidatin": {
+   "author": "JUSO Schweiz",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/34845927@N06/3559451984"
+  },
+  "Gadget": {
+   "author": "Glutnix",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/41894168820@N01/84294702"
+  },
+  "Hochseilgarten": {
+   "author": "themonnie",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/24106630@N05/2494978027"
+  },
+  "Kunstobjekt": {
+   "author": "JogiBaer2",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/50443537@N02/5023166607"
+  },
+  "Regenjacke": {
+   "author": "Member of Samirclan Duisburg",
+   "licence": "CC PDM 1.0",
+   "source": "https://www.flickr.com/photos/203805158@N06/55164714909"
+  },
+  "Instrument": {
+   "author": "James Webb Space Telescope",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/50785054@N03/5436284911"
+  },
+  "Rennpferd": {
+   "author": "Ivan Radic",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/26344495@N05/49084202221"
+  },
+  "Stadtführung": {
+   "author": "tm-md",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/28224460@N00/2593870788"
+  },
+  "Einzelzimmer": {
+   "author": "Hotel Alt-Connewitz",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/73409054@N08/8877668848"
+  },
+  "Kindheit": {
+   "author": "Region-Villach",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/68094886@N02/34429343522"
+  },
+  "Klassenfahrt": {
+   "author": "ThomasKohler",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/28077296@N02/5982674050"
+  },
+  "Übertragung": {
+   "author": "gruenenrw",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/31484439@N04/6153690520"
+  },
+  "Schaffnerin": {
+   "author": "Piratenpartei Heilbronn",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/58604947@N07/5512783746"
+  },
+  "Bauwagen": {
+   "author": "def110",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/26936994@N04/2962285291"
+  },
+  "Denkmal": {
+   "author": "Wendelin Jacober",
+   "licence": "CC CC0 1.0",
+   "source": "https://www.flickr.com/photos/91619724@N04/19051847062"
+  },
+  "Fassade": {
+   "author": "Hokeyrocks",
+   "licence": "CC CC0 1.0",
+   "source": "https://www.flickr.com/photos/75834352@N00/8785281518"
+  },
+  "Krankenschwester": {
+   "author": "ccnull.de Bilddatenbank",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/115225894@N07/54333864355"
+  },
+  "Gasse": {
+   "author": "magnetismus",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/64550890@N06/8382301682"
+  },
+  "Landschaft": {
+   "author": "David Schiersner",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/27280854@N03/10732727256"
+  },
+  "Immobilie": {
+   "author": "Zeitfixierer",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/33312196@N00/382986773"
+  },
+  "Lampion": {
+   "author": "Vincent_AF",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/25704219@N04/5086169638"
+  },
+  "Kleiderschrank": {
+   "author": "Bicycle Bob",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/81012549@N00/872050051"
+  },
+  "Kleingeld": {
+   "author": "Christoph Scholz",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/140988606@N08/34346179335"
+  },
+  "Lernende": {
+   "author": "forumbildig",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/160200532@N02/26969184178"
+  },
+  "Bar": {
+   "author": "Sam Howzit",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/12508217@N08/9090990028"
+  },
+  "Lkw": {
+   "author": "sludgegulper",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/28179929@N08/3830639351"
+  },
+  "Ritter": {
+   "author": "Ivan Radic",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/26344495@N05/49477700782"
+  },
+  "Turnier": {
+   "author": "gerriet",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/93333720@N00/3578576894"
+  },
+  "Nachtwächter": {
+   "author": "dierk schaefer",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/26480501@N06/9570346097"
+  },
+  "Märchenschloss": {
+   "author": "Genista",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/50457550@N00/3367405539"
+  },
+  "Rüstung": {
+   "author": "avatar-1",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/74511102@N00/20153614298"
+  },
+  "Renovierung": {
+   "author": "alexanderferdinand",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/80234356@N04/14014959351"
+  },
+  "Kaffeehaus": {
+   "author": "woozie2010",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/46405670@N07/4999151912"
+  },
+  "Protestaktion": {
+   "author": "Mehr Demokratie e.V",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/77383812@N06/32551585590"
+  },
+  "Lokführer": {
+   "author": "michelhuhardeaux",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/52086447@N00/4845658093"
+  },
+  "Strandbar": {
+   "author": "Polybert49",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/69460501@N04/7759238566"
+  },
+  "Atmosphäre": {
+   "author": "Astro_Alex",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/72482589@N07/44488772835"
+  },
+  "Marathon": {
+   "author": "infomatique",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/80824546@N00/5806160870"
+  },
+  "PC": {
+   "author": "njt1982",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/95494005@N00/285842826"
+  },
+  "Absperrung": {
+   "author": "liebeslakritze",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/8069051@N06/5723751103"
+  },
+  "Velo": {
+   "author": "MIKI Yoshihito",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/7940758@N07/5839515696"
+  },
+  "Arbeitsalltag": {
+   "author": "Fink&Fuchs",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/44682058@N02/7164343158"
   },
   "Wachturm": {
    "author": "steffenz",
    "licence": "CC BY 2.0",
    "source": "https://www.flickr.com/photos/82607712@N00/6207663919"
   },
+  "Zaun": {
+   "author": "michaelmueller410",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/104342908@N08/32514922168"
+  },
+  "Zusammenbruch": {
+   "author": "Uwe Kaufmann1",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/41569813@N03/7385267286"
+  },
+  "Rap": {
+   "author": "Antonio Rull",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/10497479@N08/7490217164"
+  },
+  "Nachbarschaft": {
+   "author": "ehststadtbilder",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/78289977@N06/7909412854"
+  },
+  "Rentnerin": {
+   "author": "x.huebner",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/199843594@N07/53642924170"
+  },
+  "Obdachlose": {
+   "author": "andreastrojak",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/134928025@N05/33360132988"
+  },
+  "Akademie": {
+   "author": "digital cat ",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/14646075@N03/2625858282"
+  },
+  "Knospe": {
+   "author": "marfis75",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/45409431@N00/51949350867"
+  },
+  "Bademantel": {
+   "author": "ThomasKohler",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/28077296@N02/4441260675"
+  },
+  "Bass": {
+   "author": "jadepalmer",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/40285424@N08/6584949945"
+  },
+  "Taxifahrt": {
+   "author": "GillyBerlin",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/92748110@N00/6848305613"
+  },
+  "Drohne": {
+   "author": "michael pollak",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/22294215@N06/16779533556"
+  },
+  "Bäuerin": {
+   "author": "Knipser810",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/9825339@N04/4783405425"
+  },
+  "Bergstation": {
+   "author": "Polybert49",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/69460501@N04/11309316366"
+  },
+  "Schauspielerin": {
+   "author": "VIPevent",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/95704119@N08/18666826952"
+  },
+  "Oldtimer": {
+   "author": "Fotoffigrafie",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/87418233@N06/8032729070"
+  },
+  "Solistin": {
+   "author": "Jürg Vollmer",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/38991455@N08/5531815544"
+  },
+  "Fliege": {
+   "author": "daniel.schiersner",
+   "licence": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/127269296@N06/15833426910"
+  },
+  "Flüssigkeit": {
+   "author": "DFSB DE",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://www.flickr.com/photos/72487198@N00/35301695665"
+  },
+  "Glas": {
+   "author": "Wolfgang Sauber",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:MANA_-_Glas_5.jpg"
+  },
+  "Schüssel": {
+   "author": "Bertramz",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gdah1.jpg"
+  },
+  "Otter": {
+   "author": "Bernard-Boehne",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Loutre_des_pyrenees_baronnies_2004.jpg"
+  },
+  "Astronaut": {
+   "author": "NASA",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Bruce_McCandless_II_during_EVA_in_1984.jpg"
+  },
+  "Stall": {
+   "author": "Martina Nolte",
+   "licence": "CC BY-SA 3.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:2013-05-03_Fotoflug_Leer_Papenburg_DSCF6865.jpg"
+  },
+  "Hafen": {
+   "author": "Tiesse",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:PorticcioloCedas.jpg"
+  },
   "Weihnachtsmarkt": {
    "author": "Roland Berger",
    "licence": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Christkindlesmarkt_nuernberg.jpg"
   },
+  "Ast": {
+   "author": "böhringer friedrich",
+   "licence": "CC BY-SA 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Astwuchs.JPG"
+  },
+  "Hand": {
+   "author": "Basile Morin",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Eurasian_tree_sparrows_feeding_from_the_hand_in_Ueno_Park,_Tokyo,_Japan.jpg"
+  },
+  "Großmutter": {
+   "author": "Unknown artist scanned by and courtesy of Elekes Andor",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Die_Grossmutter_im_Kreise_ihrer_Enkel_von_Franz_Hoffmann_(Zweite_Auflage)_Wilhelm_Nitzschke_Stuttgart_(1).tiff"
+  },
+  "Kartei": {
+   "author": "No machine-readable author provided. Joho345 assumed (based on copyright claims).",
+   "licence": "CC BY-SA 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Karteikasten.jpg"
+  },
+  "Fotografin": {
+   "author": "Zentralbibliothek Zürich, Graphische Sammlung und Fotoarchiv",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Zentralbibliothek_Z%C3%BCrich_-_Fotografin_in_Z%C3%BCrich_-_991057936499705501.jpg"
+  },
+  "Picknick": {
+   "author": "Eugen Klimsch",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Eugen_Klimsch_Das_Picknick_1894.jpg"
+  },
+  "Alligator": {
+   "author": "Daniel Schwen",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:FL_Alligator_1.jpg"
+  },
+  "Abendessen": {
+   "author": "Wikiuka",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Abendessen_Teilnehmer_WLB_2023_Restaurant_Charmant,_Hamburg_02.jpg"
+  },
+  "Koch": {
+   "author": "Shealeah Craighead",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Cookers_in_the_White_House_kitchen.jpg"
+  },
+  "Kasse": {
+   "author": "User:Mattes",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Florence_-_Giotto%27s_Bell_Tower_-_Cash_desk.jpg"
+  },
+  "Kaufhaus": {
+   "author": "Ansgar Koreng",
+   "licence": "CC BY-SA 3.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:Kaufhaus_Jona%C3%9F.jpg"
+  },
+  "Torbogen": {
+   "author": "JLPC",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:EgliseBerneuil.jpg"
+  },
+  "Fuß": {
+   "author": "Aleser",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Grown_man%27s_feet_2.jpg"
+  },
+  "Lehm": {
+   "author": "Kaspar1892",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wiedenbr%C3%BCck_Erdschichten.jpg"
+  },
+  "Jugend": {
+   "author": "Alagich Katya",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Teenagers_in_Moscow.jpg"
+  },
+  "Hubschrauber": {
+   "author": "Hadhuey at German Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1993-07_D%C3%A4nemark_Seaking_b.jpg"
+  },
+  "Meerschweinchen": {
+   "author": "Petra Karstedt (= PetraK ; www.Tiermotive.de)",
+   "licence": "CC BY-SA 2.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:Wildmeerschweinchen-06.jpg"
+  },
+  "Geld": {
+   "author": "Avij ( talk · contribs )",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes_(cropped).jpg"
+  },
+  "Krankenversicherungskarte": {
+   "author": "Christoph Hoffmann",
+   "licence": "CC BY-SA 2.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:Europ%C3%A4ische_Krankenversicherungskarte_(Vorderseite).jpg"
+  },
+  "Orange": {
+   "author": "Evan-Amos",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Orange-Fruit-Pieces.jpg"
+  },
+  "Ventilator": {
+   "author": "Berthold Werner",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ventilator_BW_2026-06-19_16-42-30_stack.jpg"
+  },
+  "Mittagessen": {
+   "author": "Brücke-Osteuropa",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:S%C3%A4chsischer_Sauerbraten.jpg"
+  },
+  "Eis": {
+   "author": "Canuma",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nahaufnahme_Eis_(1).jpg"
+  },
   "Wetter": {
    "author": "Stefan-Xp",
    "licence": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Aprilwetter.jpg"
+  },
+  "Sommer": {
+   "author": "Luc Viatour",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Field_Hamois_Belgium_Luc_Viatour.jpg"
+  },
+  "Familie": {
+   "author": "Eric Ward",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Family_Portrait.jpg"
+  },
+  "Saxofon": {
+   "author": "Ladabohac",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Saxofon_v_Expedi%C4%8Dn%C3%AD_klubovn%C4%9B.jpg"
+  },
+  "Turm": {
+   "author": "Wolfgang Pehlemann",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Towers_Munich_Petueltunnel_Olympia-Toren_BMW-Hoofdkantoor_muurwerk_en_staaltoren_lucht_afzuigen_uit_tunnel_via_schoorsteen_Luc_Deleu_Foto_2005_Wolfgang_Pehlemann_Wiesbaden_PICT0067.jpg"
   }
  }
 }
