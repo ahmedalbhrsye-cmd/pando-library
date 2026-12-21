@@ -2184,6 +2184,55 @@
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Western_Lowland_Gorilla_(192).jpg",
    "v": "20261221"
+  },
+  "Festspiel": {
+   "file": "img/Festspiel.webp",
+   "author": "Hiroki Ogawa",
+   "licence": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Theater_Historisches_Festspiel_Rathaus_Rothenburg_Germany_-_panoramio.jpg",
+   "v": "20261221"
+  },
+  "Shop": {
+   "file": "img/Shop.webp",
+   "author": "Cayambe",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fogo_S%C3%A3o_Filipe_shop.jpg",
+   "v": "20261221"
+  },
+  "Akku": {
+   "file": "img/Akku.webp",
+   "author": "RudolfSimon",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lithium-Ion_Cell_cylindric.JPG",
+   "v": "20261221"
+  },
+  "Raupe": {
+   "file": "img/Raupe.webp",
+   "author": "Holger Krisp",
+   "licence": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Erannis-defoliaria-Raupe-Frostspanner.jpg",
+   "v": "20261221"
+  },
+  "Hirsch": {
+   "file": "img/Hirsch.webp",
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Magdalensberg_Wildgehege_Hirsch_und_Hirschkuh_25112011_8514.jpg",
+   "v": "20261221"
+  },
+  "Wanze": {
+   "file": "img/Wanze.webp",
+   "author": "Johannes Robalotoff",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wanze-JR-T3-I160-2025-09-14.jpg",
+   "v": "20261221"
+  },
+  "Zumba": {
+   "file": "img/Zumba.webp",
+   "author": "TV Jahn-Rheine 1885 e.V.",
+   "licence": "CC BY-SA 3.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:GesundFit-Angebot_(hier_Zumba_Dance)_in_Halle_%22Berlin%22_im_Sportpark_jahn-Rheine.tif",
+   "v": "20261221"
   }
  }
 }
