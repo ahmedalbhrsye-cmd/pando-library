@@ -2436,6 +2436,55 @@
    "licence": "CC0",
    "source": "https://commons.wikimedia.org/wiki/File:Orangejuice.jpg",
    "v": "20261221"
+  },
+  "Dichte": {
+   "file": "img/Dichte.webp",
+   "author": "George Spanos",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%CE%A0%CF%8D%CF%81%CE%B3%CE%BF%CF%82_%CF%80%CF%85%CE%BA%CE%BD%CF%8C%CF%84%CE%B7%CF%84%CE%B1%CF%82.jpg",
+   "v": "20261221"
+  },
+  "Luchs": {
+   "file": "img/Luchs.webp",
+   "author": "Böhringer Friedrich",
+   "licence": "CC BY-SA 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Lynx_lynx,_Luchs_02.JPG",
+   "v": "20261221"
+  },
+  "Flughafen": {
+   "file": "img/Flughafen.webp",
+   "author": "Marc Michel",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:LSZH_001.jpg",
+   "v": "20261221"
+  },
+  "Trommel": {
+   "file": "img/Trommel.webp",
+   "author": "Unknown author Unknown author",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tropenmuseum_Royal_Tropical_Institute_Objectnumber_A-6322a_Dubbelvellige_cilindrische_trom.jpg",
+   "v": "20261221"
+  },
+  "Wüstenspringmaus": {
+   "file": "img/Wüstenspringmaus.webp",
+   "author": "Elias Neideck",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jaculus_orientalis.jpg",
+   "v": "20261221"
+  },
+  "Rost": {
+   "file": "img/Rost.webp",
+   "author": "XoMEoX",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Corrosion_(37265977216).jpg",
+   "v": "20261221"
+  },
+  "Bushaltestelle": {
+   "file": "img/Bushaltestelle.webp",
+   "author": "AlexanderRahm",
+   "licence": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bushaltestelle_Langenloh_(Petersaurach)_0332.jpg",
+   "v": "20261221"
   }
  }
 }
