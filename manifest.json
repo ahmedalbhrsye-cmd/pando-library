@@ -2422,6 +2422,20 @@
    "licence": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Zwiebel_2008-3-3-.JPG",
    "v": "20261221"
+  },
+  "Straßenbahn": {
+   "file": "img/Straßenbahn.webp",
+   "author": "Dietmar Rabich",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Stadthaus_3,_Stra%C3%9Fenbahn_--_2018_--_0942.jpg",
+   "v": "20261221"
+  },
+  "Orangensaft": {
+   "file": "img/Orangensaft.webp",
+   "author": "rawpixel.com",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Orangejuice.jpg",
+   "v": "20261221"
   }
  }
 }
