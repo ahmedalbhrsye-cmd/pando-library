@@ -1,5 +1,5 @@
 {
- "v": "20261221",
+ "v": "20261222",
  "words": {
   "aufmerksam": {
    "author": "blumenbiene",
@@ -1855,6 +1855,61 @@
    "author": "Schorle",
    "licence": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Amsel_mit_Futter.JPG"
+  },
+  "Lehrer": {
+   "author": "Master of the Codex Manesse (Additional Painter I)",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Codex_Manesse_Schulmeister_von_Esslingen.jpg"
+  },
+  "Lineal": {
+   "author": "No machine-readable author provided. Peng assumed (based on copyright claims).",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lineale.jpg"
+  },
+  "Hals": {
+   "author": "FotoFyl / Erifyli Tsavdari",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Female_neck.jpg"
+  },
+  "Notarzt": {
+   "author": "Huhu Uet",
+   "licence": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:RTW_NEF_Uetersen_03.jpg"
+  },
+  "Filmproduktion": {
+   "author": "LSDSL",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Filmproduktion_Berlin_20150303_152903.jpg"
+  },
+  "Schachbrett": {
+   "author": "Dietmar Rabich",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Schachbrett_--_2021_--_9676.jpg"
+  },
+  "Supermarkt": {
+   "author": "Peter Stehlik PS-2507",
+   "licence": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Peter_Stehlik_2012.01.11_004a.jpg"
+  },
+  "Couch": {
+   "author": "Tobias ToMar Maier",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Slightly_business_casual_Informal_wear_-_pose_on_couch.jpg"
+  },
+  "Kugelschreiber": {
+   "author": "No machine-readable author provided. Pavel Krok~commonswiki assumed (based on copyright claims).",
+   "licence": "CC BY-SA 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Ballpoint-pen-parts.jpg"
+  },
+  "Krabbe": {
+   "author": "Biopics Dan Boone Honguyenseo Bernard Picton Biopics Philippe Boujon Splette Nosferattus Rushenb",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Brachyura_montage.jpg"
+  },
+  "Palast": {
+   "author": "Diliff",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_from_gardens,_London,_UK_-_Diliff_(cropped).jpg"
   }
  }
 }
