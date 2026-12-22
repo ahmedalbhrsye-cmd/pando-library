@@ -2709,6 +2709,41 @@
    "licence": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Erdboden_gr%C3%BCn_gerissen_W.jpg",
    "v": "20261222"
+  },
+  "Boot": {
+   "file": "img/Boot.webp",
+   "author": "Ermell",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Guaruj%C3%A1_Boot_Strand_H%C3%BChner-20080502-RM-143815.jpg",
+   "v": "20261222"
+  },
+  "Lampe": {
+   "file": "img/Lampe.webp",
+   "author": "Infrogmation",
+   "licence": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:BrassOliveOilLamp2.jpg",
+   "v": "20261222"
+  },
+  "Open-Air-Kino": {
+   "file": "img/Open-Air-Kino.webp",
+   "author": "ErriTollsten",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Kinoopenair.jpg",
+   "v": "20261222"
+  },
+  "Team": {
+   "file": "img/Team.webp",
+   "author": "Biser Todorov",
+   "licence": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nat_team_of_italy_2012.jpg",
+   "v": "20261222"
+  },
+  "Junge": {
+   "file": "img/Junge.webp",
+   "author": "Luis Miguel Bugallo Sánchez http://commons.wikimedia.org/wiki/User:Lmbuga http://gl.wikipedia.org/wiki/User:Lmbuga",
+   "licence": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Felicidade_A_very_happy_boy_3.jpg",
+   "v": "20261222"
   }
  }
 }
