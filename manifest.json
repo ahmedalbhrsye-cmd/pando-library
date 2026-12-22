@@ -2891,6 +2891,83 @@
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Kasyno_Szlacheckie_we_Lwowie_(1).jpg",
    "v": "20261222"
+  },
+  "Zucker": {
+   "file": "img/Zucker.webp",
+   "author": "Romain Behar",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sucre_blanc_cassonade_complet_rapadura.jpg",
+   "v": "20261222"
+  },
+  "Hund": {
+   "file": "img/Hund.webp",
+   "author": "C voehr",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Harzer_Fuchs_H%C3%BCndin_2.jpg",
+   "v": "20261222"
+  },
+  "Weg": {
+   "file": "img/Weg.webp",
+   "author": "Benjamin Gimmel (user BenHur )",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fr%C3%BChlingslandschft_Aaretal_Schweiz.jpg",
+   "v": "20261222"
+  },
+  "Pfau": {
+   "file": "img/Pfau.webp",
+   "author": "Tuxyso",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Balzender-Blauer-Pfau-Zoo-Duisburg-2024.jpg",
+   "v": "20261222"
+  },
+  "Krankheit": {
+   "file": "img/Krankheit.webp",
+   "author": "Michael Ancher",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Michael_Ancher,_Den_syge_pige,_1882,_KMS4002,_Statens_Museum_for_Kunst.jpg",
+   "v": "20261222"
+  },
+  "Schwalbe": {
+   "file": "img/Schwalbe.webp",
+   "author": "Lothar Spurzem",
+   "licence": "CC BY-SA 2.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:Simson_Schwalbe_KR_51-1F_(2017-06-11_Sp).JPG",
+   "v": "20261222"
+  },
+  "Frühling": {
+   "file": "img/Frühling.webp",
+   "author": "Guido Gerding",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:XN_Fruehjahrswiese_00.jpg",
+   "v": "20261222"
+  },
+  "Pinguin": {
+   "file": "img/Pinguin.webp",
+   "author": "Ben Tubby",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Falkland_Islands_Penguins_36.jpg",
+   "v": "20261222"
+  },
+  "USB-Stick": {
+   "file": "img/USB-Stick.webp",
+   "author": "User:StromBer",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:USB_Stick-Schlaufe-0-Verlust.JPG",
+   "v": "20261222"
+  },
+  "Traumurlaub": {
+   "file": "img/Traumurlaub.webp",
+   "author": "dronepicr",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Traumurlaub_auf_den_Sychellen_(39617010551).jpg",
+   "v": "20261222"
+  },
+  "geöffnet": {
+   "file": "img/geöffnet.webp",
+   "author": "M 93",
+   "licence": "CC BY-SA 3.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLS_AMG_(C_197)_%E2%80%93_Frontansicht_ge%C3%B6ffnet,_10._August_2011,_D%C3%BCsseldorf.jpg",
+   "v": "20261222"
   }
  }
 }
