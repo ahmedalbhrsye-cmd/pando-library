@@ -2674,6 +2674,41 @@
    "licence": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_from_gardens,_London,_UK_-_Diliff_(cropped).jpg",
    "v": "20261222"
+  },
+  "Flugzeug": {
+   "file": "img/Flugzeug.webp",
+   "author": "Adrian Pingstone",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:G-BGMP_Reims_F172_@Cotswold_Airport,_July_2005.jpg",
+   "v": "20261222"
+  },
+  "Klappmesser": {
+   "file": "img/Klappmesser.webp",
+   "author": "Anagoria",
+   "licence": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:705_Klappmesser_aus_Inzing_anagoria.JPG",
+   "v": "20261222"
+  },
+  "Sportler": {
+   "file": "img/Sportler.webp",
+   "author": "TheBostonianLonghorn",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mattie_Larson_Nationals.JPG",
+   "v": "20261222"
+  },
+  "Uni": {
+   "file": "img/Uni.webp",
+   "author": "Madmaxmarchhare at English Wikipedia",
+   "licence": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:UNI_Lang_Hall.JPG",
+   "v": "20261222"
+  },
+  "Erdboden": {
+   "file": "img/Erdboden.webp",
+   "author": "Fornax",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Erdboden_gr%C3%BCn_gerissen_W.jpg",
+   "v": "20261222"
   }
  }
 }
