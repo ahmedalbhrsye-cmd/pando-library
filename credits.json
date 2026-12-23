@@ -1,5 +1,5 @@
 {
- "v": "20261222",
+ "v": "20261223",
  "words": {
   "aufmerksam": {
    "author": "blumenbiene",
@@ -2340,6 +2340,86 @@
    "author": "Albin Egger-Lienz",
    "licence": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Egger-Lienz_-_Die_Kellnerin_-_1903.jpg"
+  },
+  "Walross": {
+   "author": "Joel Garlich-Miller, U.S. Fish and Wildlife Service",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Pacific_Walrus_-_Bull_(8247646168).jpg"
+  },
+  "Soße": {
+   "author": "Kevin Walter",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Poultry_cream_sauce,_2006.jpg"
+  },
+  "Wasser": {
+   "author": "Dietmar Rabich",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Osterholz-Scharmbeck,_Naturschutzgebiet_%22Breites_Wasser%22_--_2018_--_3006.jpg"
+  },
+  "Krankenpfleger": {
+   "author": "Mehlauge",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Krankenschwester_(MS_Deutschland).JPG"
+  },
+  "Spezialität": {
+   "author": "Haeferl",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wasserweltfest_2012_-_Spezialit%C3%A4t_aus_der_T%C3%BCrkei.jpg"
+  },
+  "Kaktus": {
+   "author": "Usien",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Botanischer_Garten_M%C3%BCnchen_Gew%C3%A4chshaus_mit_Kakteen.JPG"
+  },
+  "Qualle": {
+   "author": "Ogmios",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Qualle_im_Sealife,_M%C3%BCnchen.ogv"
+  },
+  "Blitz": {
+   "author": "U.S. Air Force photo by Edward Aspera Jr.",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Lightning3.jpg"
+  },
+  "Tasse": {
+   "author": "Christoph Kaiser",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kaffeetasse_halbhoch_Golddekor_05,_KPM.jpg"
+  },
+  "Muschel": {
+   "author": "Jürgen Hamann",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Muschel_am_Strand_auf_Norderney_2_,_Nieders%C3%A4chsisches_Wattenmeer.jpg"
+  },
+  "Nase": {
+   "author": "LHOON",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Neus1.jpg"
+  },
+  "Emmentaler": {
+   "author": "User:Zerohund~commonswiki",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Emmentaler.jpg"
+  },
+  "Sportlerin": {
+   "author": "TheBostonianLonghorn",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mattie_Larson_Nationals.JPG"
+  },
+  "Butter": {
+   "author": "Renee Comet (National Cancer Institute)",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NCI_butter.jpg"
+  },
+  "Brombeere": {
+   "author": "Dietmar Rabich",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_B%C3%B6rnste,_Teiche_in_der_Heubachniederung,_Brombeere_--_2020_--_3572.jpg"
+  },
+  "Fitness-Studio": {
+   "author": "www.localfitness.com.au",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gym_Free-weights_Area.jpg"
   }
  }
 }
