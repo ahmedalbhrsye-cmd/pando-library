@@ -4102,6 +4102,97 @@
    "licence": "CC0",
    "source": "https://commons.wikimedia.org/wiki/File:The_Musicians_MET_DP-687-001.jpg",
    "v": "20261224"
+  },
+  "Gitarre": {
+   "file": "img/Gitarre.webp",
+   "author": "Jonathan Tessier",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sonic_Vista_Stduios_(Guitar_Wall).jpg",
+   "v": "20261224"
+  },
+  "Gepäck": {
+   "file": "img/Gepäck.webp",
+   "author": "User:Yoshi",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:WJT2005_Luggage.jpg",
+   "v": "20261224"
+  },
+  "Rassel": {
+   "file": "img/Rassel.webp",
+   "author": "Axel Heymann",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Maracas.jpg",
+   "v": "20261224"
+  },
+  "Rübe": {
+   "file": "img/Rübe.webp",
+   "author": "Peter Presslein",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Brassica_rapa_turnip.jpg",
+   "v": "20261224"
+  },
+  "Pommes": {
+   "file": "img/Pommes.webp",
+   "author": "Tristan Schmurr from Luxembourg, Luxembourg",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Belgian_fries_in_Martelange_(52957190094).jpg",
+   "v": "20261224"
+  },
+  "Stadtpark": {
+   "file": "img/Stadtpark.webp",
+   "author": "Pudelek",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Vienna_-_Stadtpark_and_Wien_river_01.jpg",
+   "v": "20261224"
+  },
+  "doppelt": {
+   "file": "img/doppelt.webp",
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wernberg_Sternberg_Pfarrkirche_hl_Georg_Vorhalle_doppelt_gekuppeltes_Renaissancefenster_17032017_6690.jpg",
+   "v": "20261224"
+  },
+  "Gebirge": {
+   "file": "img/Gebirge.webp",
+   "author": "CHAND ALIi",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Glorious-blue-mountain-range.jpg",
+   "v": "20261224"
+  },
+  "Sonne": {
+   "file": "img/Sonne.webp",
+   "author": "NASA",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sun920607.jpg",
+   "v": "20261224"
+  },
+  "Mutter": {
+   "file": "img/Mutter.webp",
+   "author": "P e z i",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kniende_Mutter_mit_Kind_Karlsplatz_DSC_7804w.jpg",
+   "v": "20261224"
+  },
+  "Tasche": {
+   "file": "img/Tasche.webp",
+   "author": "Christoph Hoffmann",
+   "licence": "CC BY-SA 2.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:Timbuk2_custom-made_messenger_bag_%E2%80%9EDeeDog%E2%80%9C.JPG",
+   "v": "20261224"
+  },
+  "Stubenfliege": {
+   "file": "img/Stubenfliege.webp",
+   "author": "USDAgov",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Common_house_fly,_Musca_domestica.jpg",
+   "v": "20261224"
+  },
+  "Winter": {
+   "file": "img/Winter.webp",
+   "author": "Aleks G",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B5%D0%B4%D1%8F%D0%BD%D0%BE%D0%B9_%D0%BB%D0%B5%D1%81.jpg",
+   "v": "20261224"
   }
  }
 }
