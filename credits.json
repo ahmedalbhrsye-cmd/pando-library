@@ -1,5 +1,5 @@
 {
- "v": "20261223",
+ "v": "20261224",
  "words": {
   "aufmerksam": {
    "author": "blumenbiene",
@@ -2850,6 +2850,51 @@
    "author": "Donatas Dabravolskas",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Real_Gabinete_Portugu%C3%AAs_de_Leitura_10.jpg"
+  },
+  "Fernseher": {
+   "author": "Stefan Kühn",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fernseher.jpg"
+  },
+  "Regenbogen": {
+   "author": "Eric Rolph at English Wikipedia",
+   "licence": "CC BY-SA 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Double-alaskan-rainbow.jpg"
+  },
+  "Untergeschoss": {
+   "author": "Richard Bartz",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:B%C3%BArfellsvirkjun-Erstes_Untergeschoss.jpg"
+  },
+  "Gespräch": {
+   "author": "Elya",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wikimania_interview_dlf3.jpg"
+  },
+  "Keks": {
+   "author": "Misterziggy",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Flowpack1.jpg"
+  },
+  "Kreuzung": {
+   "author": "August Geyler",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Eckhaus_an_der_Kreuzung_Herbartstra%C3%9Fe_-_Mierendorffstra%C3%9Fe_(Leipzig).jpg"
+  },
+  "Kursraum": {
+   "author": "Christian Mayrhofer",
+   "licence": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:WSO_Kursraum2.jpg"
+  },
+  "Patient": {
+   "author": "Aciarium",
+   "licence": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:DSC00341_Rescue_of_an_Infectious_Patient,_Training_Exercise,_Berufsrettung_Wien,_2025-10.jpg"
+  },
+  "Buch": {
+   "author": "Dr. Marcus Gossler",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Latin_dictionary.jpg"
   }
  }
 }
