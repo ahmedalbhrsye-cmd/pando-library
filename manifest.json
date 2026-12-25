@@ -5257,6 +5257,20 @@
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Briefwahl_Bundestagswahl_2017_Postkasten.jpg",
    "v": "20261225"
+  },
+  "Mülltonne": {
+   "file": "img/Mülltonne.webp",
+   "author": "3268zauber",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:M%C3%BClltonnen_diverse.JPG",
+   "v": "20261225"
+  },
+  "Wolle": {
+   "file": "img/Wolle.webp",
+   "author": "Peter van der Sluijs",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lot_of_wool.jpg",
+   "v": "20261225"
   }
  }
 }
