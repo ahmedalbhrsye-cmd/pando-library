@@ -1,5 +1,5 @@
 {
- "v": "20261224",
+ "v": "20261225",
  "words": {
   "aufmerksam": {
    "author": "blumenbiene",
@@ -3415,6 +3415,96 @@
    "author": "Christian Liebscher ( Platte )",
    "licence": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Clp_20070602_275_959-5_Twh_Erkner.jpg"
+  },
+  "Schaukel": {
+   "author": "MoSchle",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:MoSchaukel.jpg"
+  },
+  "Helm": {
+   "author": "Ermell",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kronach_Friedhof_Grabstein_Helm-20230819-RM-172855.jpg"
+  },
+  "Film": {
+   "author": "Vyacheslav Argenberg",
+   "licence": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Soviet_photographic_film_(Svema),_Rostov-on-Don,_Russia.jpg"
+  },
+  "Boje": {
+   "author": "Mummelgrummel",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Friedrichshafen_-_Boje_vor_dem_Hafen_001.jpg"
+  },
+  "Stamm": {
+   "author": "Wusel007",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Schnitt_durch_Stamm_Korkeiche.JPG"
+  },
+  "Bahn": {
+   "author": "Martin Falbisoner",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:S-Bahn_at_Hauptbahnhof_Berlin.JPG"
+  },
+  "Limonade": {
+   "author": "Adryan R. Villanueva",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mug_of_Lemonade.jpg"
+  },
+  "Igel": {
+   "author": "Tomaž Demšar at Slovenian Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Je%C5%BE_Hedgehog_1.JPG"
+  },
+  "Aquarium": {
+   "author": "User Aleš Tošovský",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Amaterske_akvarium.jpg"
+  },
+  "Flasche": {
+   "author": "Aurélien Mole",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bouteille.jpg"
+  },
+  "Lerche": {
+   "author": "Daniel Pettersson",
+   "licence": "CC BY-SA 2.5 se",
+   "source": "https://commons.wikimedia.org/wiki/File:Alauda_arvensis_2.jpg"
+  },
+  "Balkon": {
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Poertschach_Johannaweg_1_Villa_Venezia_SW-Balkon_17042017_5014.jpg"
+  },
+  "Alm": {
+   "author": "H. Zell",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Seiser_Alm_04.jpg"
+  },
+  "Müsli": {
+   "author": "Original description was: I, VirtualSteve took this photograph on February 19, 2006.",
+   "licence": "CC BY-SA 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Muesli.jpg"
+  },
+  "Abend": {
+   "author": "Frank Liebig",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Abend_(M%C3%BCritz).JPG"
+  },
+  "Unterwäsche": {
+   "author": "Silar",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:02019_1105_Unterw%C3%A4sche,_Mickiewicza_Street_in_Sanok.jpg"
+  },
+  "Abendkleidung": {
+   "author": "No machine-readable author provided. Miskatonic assumed (based on copyright claims).",
+   "licence": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Gaskell402282006.JPG"
+  },
+  "Baumrinde": {
+   "author": "Atamari",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Robinia_pseudacadia_(Cortex).jpg"
   }
  }
 }
