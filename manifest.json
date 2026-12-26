@@ -5565,6 +5565,76 @@
    "licence": "CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:HansomCab.jpg",
    "v": "20261226"
+  },
+  "Ketchup": {
+   "file": "img/Ketchup.webp",
+   "author": "Kim Holger Kelting",
+   "licence": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ketchup_20160918_181342_(cropped).jpg",
+   "v": "20261226"
+  },
+  "Motor": {
+   "file": "img/Motor.webp",
+   "author": "en:User:C_J_Cowie",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Motors01CJC.jpg",
+   "v": "20261226"
+  },
+  "Baum": {
+   "file": "img/Baum.webp",
+   "author": "No machine-readable author provided. Jdforrester assumed (based on copyright claims).",
+   "licence": "CC BY 1.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sequoiadendron_giganteum_at_Kenilworth_Castle.jpg",
+   "v": "20261226"
+  },
+  "Kopierer": {
+   "file": "img/Kopierer.webp",
+   "author": "Joseph Barillari at en.wikipedia .",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Xerox_photocopier_in_GlenOak_High_School_library_2004.jpg",
+   "v": "20261226"
+  },
+  "Senior": {
+   "file": "img/Senior.webp",
+   "author": "Ulrich Wienke",
+   "licence": "CC BY-SA 3.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F081096-0027,_Bad_Godesberg,_Altenbegegnungsst%C3%A4tte.jpg",
+   "v": "20261226"
+  },
+  "Brühe": {
+   "file": "img/Brühe.webp",
+   "author": "Rainer Z ...",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:H%C3%BChnerbr%C3%BChe-1.jpg",
+   "v": "20261226"
+  },
+  "Knabe": {
+   "file": "img/Knabe.webp",
+   "author": "Kreuzschnabel",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2015_Knabe_in_Gefahr_Remseck.jpg",
+   "v": "20261226"
+  },
+  "Koffer": {
+   "file": "img/Koffer.webp",
+   "author": "User:Mattes",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Reisegep%C3%A4ck.JPG",
+   "v": "20261226"
+  },
+  "E-Book-Reader": {
+   "file": "img/E-Book-Reader.webp",
+   "author": "Paulpaul",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Cybook_Opus_Bookeen.jpg",
+   "v": "20261226"
+  },
+  "Diesel": {
+   "file": "img/Diesel.webp",
+   "author": "George Chernilevsky",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Diesel_locomotive_ChME3-5947_in_Vinnitsa_railway_station,_Ukraine,_2012.jpg",
+   "v": "20261226"
   }
  }
 }
