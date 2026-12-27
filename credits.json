@@ -4240,6 +4240,31 @@
    "author": "see permissions",
    "licence": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Hustaler_um_1717,_CNG.jpg"
+  },
+  "Joghurt": {
+   "author": "No machine-readable author provided. Rainer Zenz assumed (based on copyright claims).",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Joghurt.jpg"
+  },
+  "Düsseldorf": {
+   "author": "Martin Falbisoner",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Neuer_Zollhof_D%C3%BCsseldorf_at_Blue_Hour.JPG"
+  },
+  "Museum": {
+   "author": "Diliff",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Natural_History_Museum_London_Jan_2006.jpg"
+  },
+  "Blumentopf": {
+   "author": "Lombroso",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Flowerpot_1.jpg"
+  },
+  "Flohmarkt": {
+   "author": "Fridolin freudenfett",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gesundbrunnen_Travem%C3%BCnder_Stra%C3%9Fe_Flohmarkt-003.jpg"
   }
  }
 }
