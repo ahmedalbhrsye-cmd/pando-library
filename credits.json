@@ -1,5 +1,5 @@
 {
- "v": "20261228",
+ "v": "20261229",
  "words": {
   "aufmerksam": {
    "author": "blumenbiene",
@@ -4610,6 +4610,51 @@
    "author": "JJ Ying jjying",
    "licence": "CC0",
    "source": "https://commons.wikimedia.org/wiki/File:Metal_chain_(Unsplash).jpg"
+  },
+  "Gitter": {
+   "author": "Håkan Svensson Xauxa",
+   "licence": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Parque_Juan_Carlos_I_Rejas01.jpg"
+  },
+  "Elternabend": {
+   "author": "Gumtau",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Elternabend_zur_Problematik_der_Ganztagesschule_in_Bayern_in_der_Starzelbachschule_Eichenau_Germany.jpg"
+  },
+  "Rollstuhl": {
+   "author": "Ermell",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wien_Burggarten_Rollstuhl-20090610-RM-144902.jpg"
+  },
+  "Reise": {
+   "author": "Peter Raap",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bahnsteig_Bremerhaven_Hbf.jpg"
+  },
+  "Actionfilm": {
+   "author": "Luc Viatour",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Stunt_Pyrotechnics_Luc_Viatour.jpg"
+  },
+  "Fußball": {
+   "author": "Rick Dikeman",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Football_in_Bloomington,_Indiana,_1995.jpg"
+  },
+  "Werkzeug": {
+   "author": "Dietmar Rabich",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Sythen,_Quarzwerke,_Werkzeug_in_der_Werkzeughalle_--_2014_--_4059.jpg"
+  },
+  "Weihnachten": {
+   "author": "Fra Bartolomeo",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Fra_Bartolomeo_-_Holy_Family_-_BStGS_WAF_191.jpg"
+  },
+  "Audioguide": {
+   "author": "Tiankongguangzi",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Audio_guide_with_display.jpg"
   }
  }
 }
