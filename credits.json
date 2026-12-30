@@ -1,5 +1,5 @@
 {
- "v": "20261229",
+ "v": "20261230",
  "words": {
   "aufmerksam": {
    "author": "blumenbiene",
@@ -4865,6 +4865,51 @@
    "author": "Lukas Raich",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Stehplatz-G%C3%A4ste.JPG"
+  },
+  "Entspannung": {
+   "author": "dronepicr",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Entspannung_Malediven_(29158648960).jpg"
+  },
+  "Einkaufszentrum": {
+   "author": "Dr. Thomas Liptak",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Paris,_Galeries_Lafayette_Haussmann,_Coupole.jpg"
+  },
+  "Wanderer": {
+   "author": "Caspar David Friedrich",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg"
+  },
+  "Feuerwehr": {
+   "author": "Sylvain Pedneault",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fire_inside_an_abandoned_convent_in_Massueville,_Quebec,_Canada.jpg"
+  },
+  "See": {
+   "author": "Myrabella",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gentau_Pic_du_Midi_Ossau.jpg"
+  },
+  "Tierbild": {
+   "author": "Ludger Tom Ring the Younger",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:LWL_Museum_f%C3%BCr_Kunst_und_Kultur-Ludger_tom_Ring_II-Tierbild_mit_Ginsterkatze_DSC7024.jpg"
+  },
+  "Volksfest": {
+   "author": "Usien",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Oktoberfest_Hofbr%C3%A4uzelt_belebte_Wiesenstrasse.jpg"
+  },
+  "Wagen": {
+   "author": "Lothar Spurzem",
+   "licence": "CC BY-SA 2.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:Opel-Grand-Prix-Wagen,_Bj._1913_(2008-08-28).JPG"
+  },
+  "Kitesurfen": {
+   "author": "Da.Informator",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kitesurfing_in_Sweden.jpg"
   }
  }
 }
