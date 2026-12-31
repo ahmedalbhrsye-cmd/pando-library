@@ -1,5 +1,5 @@
 {
- "v": "20261230",
+ "v": "20261231",
  "words": {
   "aufmerksam": {
    "author": "blumenbiene",
@@ -5165,6 +5165,31 @@
    "author": "Photo: Andreas Praefcke",
    "licence": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Klassenzimmer_Schult%C3%BCte_Museum_Senftenberg.jpg"
+  },
+  "Kinderwagen": {
+   "author": "Benutzer:Sky ffm",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kinderwagen_1.jpg"
+  },
+  "Wagenburg": {
+   "author": "Não identificado",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:03-atl2021_arma-fogo-portatil-5_-_Image_207958.jpg"
+  },
+  "Lautsprecher": {
+   "author": "Consecutor",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Konuslautsprecher.jpg"
+  },
+  "Cafeteria": {
+   "author": "DeVos Max",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cafeteria_aboard_MV_Tacoma.jpg"
+  },
+  "Essig": {
+   "author": "No machine-readable author provided. Rainer Zenz assumed (based on copyright claims).",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Essig-1.jpg"
   }
  }
 }
