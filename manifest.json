@@ -7399,6 +7399,41 @@
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Die_letzten_Zeugen_Ffm_6516_Michelides.jpg",
    "v": "20261231"
+  },
+  "Künstler": {
+   "file": "img/Künstler.webp",
+   "author": "Felix Kristallovich",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:RaB_Florian_K%C3%BCnstler_in_Hexenh%C3%BCtte.jpg",
+   "v": "20261231"
+  },
+  "Bergsteiger": {
+   "file": "img/Bergsteiger.webp",
+   "author": "Cactus26",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:VenedigerSeilschaftAmGipfelgrat.jpg",
+   "v": "20261231"
+  },
+  "Durchsage": {
+   "file": "img/Durchsage.webp",
+   "author": "Eugen Nosko",
+   "licence": "CC BY-SA 3.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:Fotothek_df_n-10_0000454.jpg",
+   "v": "20261231"
+  },
+  "Bern": {
+   "file": "img/Bern.webp",
+   "author": "de:Benutzer:Reaast",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Bern_luftaufnahme.png",
+   "v": "20261231"
+  },
+  "Synchronsprecherin": {
+   "file": "img/Synchronsprecherin.webp",
+   "author": "Vincent Diamante",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:LipSyncRecording.jpg",
+   "v": "20261231"
   }
  }
 }
