@@ -7609,6 +7609,20 @@
    "licence": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Nissan_Leaf_Ladekabel_230V_gro%C3%9F.JPG",
    "v": "20261231"
+  },
+  "Besteck": {
+   "file": "img/Besteck.webp",
+   "author": "The weaver",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cutlery.jpg",
+   "v": "20261231"
+  },
+  "Leserin": {
+   "file": "img/Leserin.webp",
+   "author": "Albert Anker",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Albert_Anker_-_Eine_Gotthelf-Leserin.jpg",
+   "v": "20261231"
   }
  }
 }
