@@ -7266,6 +7266,41 @@
    "licence": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Essig-1.jpg",
    "v": "20261231"
+  },
+  "Fahrschule": {
+   "file": "img/Fahrschule.webp",
+   "author": "Usien",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fahrschulauto_VW_Austria_St_Johann.JPG",
+   "v": "20261231"
+  },
+  "Pkw": {
+   "file": "img/Pkw.webp",
+   "author": "Alexander-93",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:BMW_G60_520i_1X7A2443.jpg",
+   "v": "20261231"
+  },
+  "Salbe": {
+   "file": "img/Salbe.webp",
+   "author": "Harmid",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Lanolinezalf_-_detail.jpg",
+   "v": "20261231"
+  },
+  "Müll": {
+   "file": "img/Müll.webp",
+   "author": "Friedrich Haag",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:001_2011_10_02_M%C3%BCll_und_Abfallmanagement.jpg",
+   "v": "20261231"
+  },
+  "Abschleppwagen": {
+   "file": "img/Abschleppwagen.webp",
+   "author": "High Contrast",
+   "licence": "CC BY 3.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:Abschleppfahrzeug_-_LKW.JPG",
+   "v": "20261231"
   }
  }
 }
