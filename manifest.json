@@ -7882,6 +7882,20 @@
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Zentrale_zone_mexikoring_02.jpg",
    "v": "20270101"
+  },
+  "Pfandflasche": {
+   "file": "img/Pfandflasche.webp",
+   "author": "Photograph: Frank C. Müller , Baden-Baden",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sprudelkasten_(fcm).jpg",
+   "v": "20270101"
+  },
+  "Frucht": {
+   "file": "img/Frucht.webp",
+   "author": "Photos courtesy of Christian Ziegler.",
+   "licence": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Forest_fruits_from_Barro_Colorado.png",
+   "v": "20270101"
   }
  }
 }
