@@ -7826,6 +7826,20 @@
    "licence": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:ELW2-Besprechungsraum_modified.jpg",
    "v": "20270101"
+  },
+  "Verkehrssituation": {
+   "file": "img/Verkehrssituation.webp",
+   "author": "Wikitarisch",
+   "licence": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Verkehrssituation_ohne_Fu%C3%9F-_und_Radwege_(Gudow).jpg",
+   "v": "20270101"
+  },
+  "Mehrwegflasche": {
+   "file": "img/Mehrwegflasche.webp",
+   "author": "Photograph: Frank C. Müller , Baden-Baden",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sprudelkasten_(fcm).jpg",
+   "v": "20270101"
   }
  }
 }
