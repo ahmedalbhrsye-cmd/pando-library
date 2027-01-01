@@ -8008,6 +8008,20 @@
    "licence": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Krankenzimmer.JPG",
    "v": "20270101"
+  },
+  "autonom": {
+   "file": "img/autonom.webp",
+   "author": "Alexander Migl",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Navya_Autonom_Shuttle_IAA_2021_1X7A0172.jpg",
+   "v": "20270101"
+  },
+  "Straßenlampe": {
+   "file": "img/Straßenlampe.webp",
+   "author": "Dietmar Rabich",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Norderney,_Promenade_--_2018_--_0917.jpg",
+   "v": "20270101"
   }
  }
 }
