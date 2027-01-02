@@ -8323,6 +8323,20 @@
    "licence": "CC BY 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Galerie_Colbert.jpg",
    "v": "20270102"
+  },
+  "Pfandbecher": {
+   "file": "img/Pfandbecher.webp",
+   "author": "Greta RECUP",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:RECUP_Pfandbecher_(c)recup.jpg",
+   "v": "20270102"
+  },
+  "Experiment": {
+   "file": "img/Experiment.webp",
+   "author": "Daniel Nikolaus Chodowiecki",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Anfang_des_menschlichen_Verstandes_by_Daniel_Chorodecki_(150289189).jpg",
+   "v": "20270102"
   }
  }
 }
