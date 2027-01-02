@@ -1,5 +1,5 @@
 {
- "v": "20270101",
+ "v": "20270102",
  "words": {
   "aufmerksam": {
    "author": "blumenbiene",
@@ -5805,6 +5805,21 @@
    "author": "David Rydevik (email: david.rydevik gmail.com ), Stockholm, Sweden.",
    "licence": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:2004-tsunami.jpg"
+  },
+  "Umweltschutz": {
+   "author": "Dirk Ingo Franke",
+   "licence": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Berlin_roeblingstrasse_25.10.2012_13-16-01.jpg"
+  },
+  "Skulptur": {
+   "author": "Jörg Bittner Unna",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU005_denoised.jpg"
+  },
+  "Biene": {
+   "author": "Sputniktilt",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bee_on_Echinacea.jpg"
   }
  }
 }
