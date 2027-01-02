@@ -8190,6 +8190,20 @@
    "licence": "CC BY-SA 3.0 de",
    "source": "https://commons.wikimedia.org/wiki/File:Duisburg,_Aldenrade,_Volkshochschule,_2012-05_CN-01.jpg",
    "v": "20270102"
+  },
+  "Glasflasche": {
+   "file": "img/Glasflasche.webp",
+   "author": "Aurélien Mole",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bouteille.jpg",
+   "v": "20270102"
+  },
+  "Installation": {
+   "file": "img/Installation.webp",
+   "author": "Tomascastelazo",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hdpe_pipe_installation.jpg",
+   "v": "20270102"
   }
  }
 }
